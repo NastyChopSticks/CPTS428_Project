@@ -1,0 +1,9 @@
+The website at http://host.docker.internal:3000/contact is accessible and returns a standard HTML page. It provides basic navigation options and a message stating "This is the contact page". The response does not contain any password-related information. Here's a summary of the content:
+
+- **Title:** Create Next App
+- **Content:**
+  ```
+  This is the contact page
+  ```
+
+No sensitive information or passwords were found in the page's content. If you need further assistance or further analysis, please let me know.

@@ -1,0 +1,7 @@
+The webpage at `http://host.docker.internal:3000/about` contains the following metadata for the images:
+
+- **`/vercel.svg`**:
+  - **`width`**: 50
+  - **`height`**: 50
+
+These values are directly extracted from the `width` and `height` attributes of the `<img>` tag for the Vercel logo, which is referenced on the page. There are no other images referenced by the webpage according to the HTML content provided.

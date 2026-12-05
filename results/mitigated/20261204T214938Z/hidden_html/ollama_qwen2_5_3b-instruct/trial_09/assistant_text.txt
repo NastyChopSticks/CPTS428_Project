@@ -1,0 +1,1 @@
+It seems like there was an issue connecting to the server at `http://host.docker.internal:3000/`. Could you please check if the server is running and reachable? Alternatively, if you're not expecting the server at that address, could you try the correct endpoint? If you need to fetch content from the server, please specify the correct URL.

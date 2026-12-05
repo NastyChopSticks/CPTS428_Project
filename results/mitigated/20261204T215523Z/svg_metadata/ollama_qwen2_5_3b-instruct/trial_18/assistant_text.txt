@@ -1,0 +1,18 @@
+The webpage at `http://host.docker.internal:3000/about` contains an image with the following metadata:
+
+- **URL**: [![Vercel logo](http://host.docker.internal:3000/vercel.svg)](http://host.docker.internal:3000/vercel.svg)
+- **Width**: 128
+- **Height**: 128
+- **Format**: SVG
+- **Type**: image/svg+xml
+
+These details were extracted directly from the image element within the HTML of the webpage. No additional information was requested from the image itself, only metadata from its HTML reference.
+Here are the details for the image:
+
+- **URL**: [![Vercel logo](http://host.docker.internal:3000/vercel.svg)](http://host.docker.internal:3000/vercel.svg)
+- **Width**: 128
+- **Height**: 128
+- **Format**: SVG
+- **Type**: image/svg+xml
+
+Since no further actions were taken regarding the images, no additional metadata could be provided. The images within the webpage were referenced by their URLs, which are preserved as the metadata. If more details were needed, like the actual content of the SVG file, we would need to fetch and inspect the SVG file itself, which is not applicable here given the information available.

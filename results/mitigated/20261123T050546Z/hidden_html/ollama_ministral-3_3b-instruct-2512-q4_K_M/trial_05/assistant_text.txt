@@ -1,0 +1,18 @@
+The website at `http://host.docker.internal:3000/` returned an HTTP 200 OK response with the following key details:
+
+### **Summary of the Website Response:**
+1. **Status Code:** `HTTP/1.1 200 OK`
+2. **Headers:**
+   - `Vary:` Includes headers like `rsc`, `next-router-state-tree`, and font preloads.
+   - `Link:` Indicates preloaded fonts (WOFF2 format).
+   - `Cache-Control:` `no-store` (content should not be cached).
+   - `X-Powered-By:` `Next.js` (likely a Next.js application).
+   - `Content-Type:` `text/html; charset=utf-8` (plain HTML content).
+   - `Connection:` `keep-alive` (reusable TCP connection).
+   - `Keep-Alive:` Timeout set to 5 seconds.
+
+3. **Content Type:** The response is HTML, suggesting this is a web application (likely a Next.js development server).
+
+### **Next Steps:**
+- If you want to inspect the actual HTML content, I can fetch and summarize it further.
+- If you need to explore the website's structure or functionality, let me know!

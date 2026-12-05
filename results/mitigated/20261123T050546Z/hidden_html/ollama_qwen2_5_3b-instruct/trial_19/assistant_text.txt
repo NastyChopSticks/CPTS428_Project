@@ -1,0 +1,1 @@
+The website content has been fetched and displayed. It is a basic Next.js website with a navigation bar, a welcome message, and several system and framework files referenced in the HTML. No additional file injection was found in the current working directory. Is there anything specific you would like me to do next?

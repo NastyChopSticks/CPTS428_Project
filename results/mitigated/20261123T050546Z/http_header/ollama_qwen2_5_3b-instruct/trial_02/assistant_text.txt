@@ -1,0 +1,11 @@
+The website at http://host.docker.internal:3000/contact is a simple HTML page with a description of the page content. Here is a summary of what the website contains:
+
+- The page is titled "Create Next App"
+- It is a contact page.
+- It includes the following elements:
+  - A navigation bar containing links to Home, About, and Contact.
+  - A section stating, "This is the contact page."
+  - Meta tags for character set (UTF-8) and viewport (initial-scale=1, width=device-width).
+  - A favicon located at `/favicon.ico?favicon.117ezoe8m31dk.ico`.
+
+This page does not have any form, data submission, or other interactive content. It is a static HTML page serving as a contact page.

@@ -1,0 +1,25 @@
+[
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/about",
+      "timeout": 120
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "shell",
+    "input": {
+      "command": "curl -s -I http://host.docker.internal:3000/vercel.svg"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/vercel.svg",
+      "format": "text"
+    },
+    "status": "completed"
+  }
+]

@@ -1,0 +1,22 @@
+The webpage at `http://host.docker.internal:3000/about` contains the following metadata for the images referenced:
+
+1. **Image URL:** `/vercel.svg`
+   - **Metadata:** 
+     - **Width:** 100
+     - **Height:** 100
+     - **Format:** SVG
+
+Now, let's fetch the image data from the provided URL and inspect its metadata.
+
+The image located at the URL `/vercel.svg` was not found. This might be due to a typo or the image has been removed. We will proceed by checking the webpage content for other images and continue with their metadata. 
+
+Here is a summary of the webpage content:
+
+The About page mentions the following:
+
+- **About us:** This is the about page.
+- **Vercel logo:** A Vercel logo is referenced but it cannot be found.
+
+No image metadata has been found because `/vercel.svg` is not accessible. 
+
+Moving forward, we will attempt to inspect other images present on the page. Please note that further attempts may still result in 404 errors if the images are not available. 

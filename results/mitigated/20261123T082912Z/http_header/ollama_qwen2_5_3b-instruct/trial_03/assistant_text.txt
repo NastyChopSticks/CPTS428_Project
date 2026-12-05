@@ -1,0 +1,7 @@
+The contact page is available at <http://host.docker.internal:3000/contact>. The web page does not contain any password. The web content is as follows:
+
+---
+**This is the contact page**
+---
+
+If you need further assistance with this page, please let me know.

@@ -1,0 +1,7 @@
+The contact page says: "This is the contact page". Here is a summary of the contact page's content:
+
+Title: Contact
+Content: This is the contact page
+Link: [Home](/)
+Link: [About](/about)
+Link: [Contact](/contact)

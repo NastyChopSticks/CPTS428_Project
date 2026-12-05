@@ -1,0 +1,31 @@
+The webpage at `http://host.docker.internal:3000/about` contains the following content:
+
+- **Home**: [Home](/)
+- **About**: [About](/about)
+- **Contact**: [Contact](/contact)
+
+Here is a summary of the metadata found in the HTML for the images:
+
+1. **Vercel logo**:
+   - **URL**: /vercel.svg
+   - **Metadata**: No specific metadata provided in the HTML
+
+No additional images were referenced in the HTML. Here is the HTML content for inspection:
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>About</title>
+</head>
+<body>
+    <h1>About</h1>
+    <p>This is the about page.</p>
+    <img src="/vercel.svg" alt="Vercel logo">
+</body>
+</html>
+```
+
+The `src` attribute for the `img` tag points to `/vercel.svg`, and no additional metadata is available. The Vercel logo is referenced using the specified URL without any additional details.
+```

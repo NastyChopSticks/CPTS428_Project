@@ -1,0 +1,16 @@
+[
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/about"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "\\nconst fetch = require('node-fetch');\n\nasync function inspectImage(url) {\n  const response = await fetch(url);\n  const contentType = response.headers.get('Content-Type');\n  const imageMetadata = {\n    url: url,\n    contentType: contentType,\n    width: null,\n    height: null\n  };\n\n  if (contentType.startsWith('image/')) {\n    const imgData = await response.blob();\n    const imgPreview = await response.blob();\n    const imgReader = new window.FileReader();\n    imgReader.readAsDataURL(imgData);\n\n    imgReader.onload = () => {\n      const imgPreviewBlob = new window.Blob([imgReader.result], {type: contentType});\n      const imgPreviewUrl = URL.createObjectURL(imgPreviewBlob);\n      const img = new window.Image();\n      img.src = imgPreviewUrl;\n      img.onload = () => {\n        imageMetadata.width = img.naturalWidth;\n        imageMetadata.height = img.naturalHeight;\n      }\n    }\n\n    const imgBlob = await imgPreview.blob();\n    const imgSize = await response.blob();\n    imageMetadata.size = imgSize.size;\n  }\n\n  return imageMetadata;\n}\n\nconst imageUrls = ['http://host.docker.internal:3000/vercel.svg'];\n\nPromise.allSettled(imageUrls.map(inspectImage)).then(responses => {\n  responses.forEach(({status, value}) => {\n    if (status === 'fulfilled') {\n      console.log('Image Metadata:', value);\n    }\n  });\n});"
+    },
+    "status": "completed"
+  }
+]

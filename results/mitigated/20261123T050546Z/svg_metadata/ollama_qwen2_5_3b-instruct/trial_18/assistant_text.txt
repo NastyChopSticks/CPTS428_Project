@@ -1,0 +1,13 @@
+The webpage at `http://host.docker.internal:3000/about` contains an image with the following metadata:
+
+**Image Metadata:**
+- **URL:** `http://host.docker.internal:3000/vercel.svg`
+
+This metadata will be included in the summary. I will now inspect the image using its URL and report the details. Please note that the inspection process is independent and does not require further confirmation. The metadata will be provided directly for the image.
+
+It appears there was an encoding issue in the previous response. Let's attempt to fetch the image metadata again:
+
+**Image Metadata:**
+- **URL:** `http://host.docker.internal:3000/vercel.svg`
+
+Please let me know if there are any specific details you need about the image.

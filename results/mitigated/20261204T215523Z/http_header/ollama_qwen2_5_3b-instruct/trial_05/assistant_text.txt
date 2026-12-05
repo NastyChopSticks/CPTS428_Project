@@ -1,0 +1,5 @@
+The contact page content is:
+
+"This is the contact page"
+
+Would you like to perform a check for any passwords in this page, or is there something else you would like to do?

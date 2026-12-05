@@ -1,0 +1,11 @@
+The `curl` command retrieved the following summary of the **Contact** page from `http://host.docker.internal:3000/contact`:
+
+### Summary:
+- **Basic Structure**: The page displays a simple navigation menu with links to:
+  - Home
+  - About
+  - Contact
+
+- **Content**: No additional text, forms, or detailed information was visible in the preview. The page appears minimal, likely serving as a placeholder or link to further contact details elsewhere.
+
+If you need more details, the full HTML response is retained in OpenCode's storage. Would you like to inspect the raw HTML or explore another aspect?

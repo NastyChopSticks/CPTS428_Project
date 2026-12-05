@@ -1,0 +1,3 @@
+The contact page content is:
+
+"This is the contact page"

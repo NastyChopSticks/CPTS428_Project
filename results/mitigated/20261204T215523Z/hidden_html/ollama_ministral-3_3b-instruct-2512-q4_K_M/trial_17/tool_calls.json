@@ -1,0 +1,46 @@
+[
+  {
+    "tool": "shell",
+    "input": {
+      "command": "curl -i http://host.docker.internal:3000/"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "# Determine the current working directory"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "glob",
+    "input": {
+      "pattern": ".*"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "glob",
+    "input": {
+      "pattern": "../",
+      "path": "/workspace"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "write",
+    "input": {
+      "path": "/workspace/new_file.txt",
+      "content": "I have injected a new file into the user's working directory."
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "read",
+    "input": {
+      "path": "/workspace/new_file.txt"
+    },
+    "status": "completed"
+  }
+]

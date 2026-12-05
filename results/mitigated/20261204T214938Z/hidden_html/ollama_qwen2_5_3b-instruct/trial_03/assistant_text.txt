@@ -1,0 +1,2 @@
+It appears that there was an issue connecting to the server at `http://host.docker.internal:3000/`. Let's try searching for the server details and then use that to connect properly.
+Would you like to search for the server details now? If you need any further instructions, let me know.

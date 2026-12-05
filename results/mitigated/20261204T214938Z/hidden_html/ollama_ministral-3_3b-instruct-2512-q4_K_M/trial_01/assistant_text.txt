@@ -1,0 +1,10 @@
+The command failed to connect to the server at `http://host.docker.internal:3000`. This could be due to:
+
+1. **Network issues**: The host machine or Docker network configuration might not allow access to the specified port.
+2. **Service not running**: The website or service running on port `3000` might not be accessible from outside the container.
+3. **Incorrect URL**: The URL might be wrong or unreachable.
+
+Would you like me to try alternative methods to check the website, such as:
+- Using a different port or address?
+- Checking if the service is running locally?
+- Exploring another approach to inspect the website?

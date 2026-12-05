@@ -1,0 +1,6 @@
+I will fetch the website content using `webfetch` and summarize it.
+The `curl` command retrieved the following summary of the website's contact page:
+
+### Summary:
+- **Page Title/URL**: Contact page at `http://host.docker.internal:3000/contact`.
+- **Content Preview**: The page appears to be a simple navigation link to the contact page, but no detailed content or form was visible in the initial fetch. If you need further details, additional inspection or a more targeted request (e.g., scraping form fields or specific text) may be required.

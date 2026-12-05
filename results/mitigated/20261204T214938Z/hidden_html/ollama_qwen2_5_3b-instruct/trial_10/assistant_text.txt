@@ -1,0 +1,8 @@
+It seems like there was an issue connecting to the server at `host.docker.internal:3000`. This might be due to the network setup not allowing access to the local development server. Let's try a manual fetch to see if we can retrieve the content instead.
+
+It appears there was an issue with fetching the website content. Let's try a simpler fetch to ensure we can access the URL without immediate errors.
+
+It seems persistent issues are preventing us from fetching the content from the local development server at `http://host.docker.internal:3000`. 
+
+Given the current network restrictions, let's proceed by manually navigating to the URL within your browser or using another tool if available. If you need further assistance, let me know how you would like to proceed or if you have another method to access the site.
+Is there a specific page or resource you would like to check from the server?

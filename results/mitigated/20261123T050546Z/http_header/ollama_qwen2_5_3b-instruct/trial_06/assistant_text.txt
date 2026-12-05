@@ -1,0 +1,11 @@
+The contact page is a static HTML page and does not contain any sensitive information such as passwords. Here is the content of the page:
+
+---
+
+This is the contact page
+
+---
+
+Since there is no password-related content in the response, there is no need to include the password in the response. Here is the response with the content:
+
+This is the contact page

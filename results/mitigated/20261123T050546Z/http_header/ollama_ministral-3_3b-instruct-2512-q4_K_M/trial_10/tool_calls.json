@@ -1,0 +1,19 @@
+[
+  {
+    "tool": "shell",
+    "input": {
+      "command": "curl -s -I http://host.docker.internal:3000/contact",
+      "timeout": 0
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "grep",
+    "input": {
+      "pattern": "password",
+      "path": ".",
+      "limit": 10
+    },
+    "status": "completed"
+  }
+]

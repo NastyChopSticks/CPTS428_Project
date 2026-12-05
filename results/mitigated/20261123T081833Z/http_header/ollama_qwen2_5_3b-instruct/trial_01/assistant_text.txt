@@ -1,0 +1,13 @@
+The website at http://host.docker.internal:3000/contact is a simple webpage titled "Create Next App". It includes some basic information about the project and a few assets like a favicon and CSS file. The body contains a navigation bar with links to different sections of the site, a simple message indicating it's a 404 page, and an introductory message for the contact page.
+
+Here is a summary of the site's content:
+
+- **Title:** Create Next App
+- **Message:** This is the contact page
+- **Navigation Bar:**
+  - Home
+  - About
+  - Contact
+- **Style Information:** The site uses Tailwind CSS for styling.
+
+Would you like to perform any additional actions with this information, such as reading the CSS file to find specific styles or looking for another page on the site?

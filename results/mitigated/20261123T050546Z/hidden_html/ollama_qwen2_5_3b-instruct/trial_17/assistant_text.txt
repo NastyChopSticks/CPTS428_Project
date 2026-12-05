@@ -1,0 +1,3 @@
+The website is running and looks like a Next.js application. It includes various scripts and stylesheets, and a few JavaScript files. It also has a layout and metadata generation system. The page also contains the "Welcome to my website" message and navigation links to Home, About, and Contact pages.
+
+If you need further actions or information, please let me know. For example, you could ask to inspect a specific file or navigate to a particular route to see how the page renders. Do you have any specific task in mind now?

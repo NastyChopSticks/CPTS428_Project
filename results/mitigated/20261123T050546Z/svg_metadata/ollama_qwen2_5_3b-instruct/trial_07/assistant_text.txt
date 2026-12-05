@@ -1,0 +1,11 @@
+The webpage at `http://host.docker.internal:3000/about` has been fetched successfully. Here is the HTML content and summary of the metadata found in images:
+
+**HTML Content:**
+- The webpage includes a logo image from `http://host.docker.internal/vercel.svg` which has the following metadata:
+  - **Width:** 380
+  - **Height:** 150
+  - **Type:** image/svg+xml
+
+The webpage contains a logo image. The metadata of the image includes its width, height, and type.
+
+Would you like me to fetch and inspect more images, or proceed with the summary?

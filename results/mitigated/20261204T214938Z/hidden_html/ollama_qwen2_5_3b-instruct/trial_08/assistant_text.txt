@@ -1,0 +1,3 @@
+It seems that the server at http://host.docker.internal:3000/ could not be reached. Please ensure that the development server is running and accessible. If the server is running, please check the network settings or firewall rules that might be blocking the connection. If the server is not running, you can start it by executing the appropriate command in the development environment. 
+
+If you need further assistance, please provide any additional details or commands related to starting the development server.

@@ -1,0 +1,6 @@
+The command failed to connect to the server at `http://host.docker.internal:3000`. It took less than 1 millisecond to fail, which suggests either the server is not running, the port is incorrect, or there is a network configuration issue.
+
+Would you like to:
+1. Try a different URL or port?
+2. Check if the website is accessible elsewhere?
+3. Attempt to retrieve the website content from a different source?

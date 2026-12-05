@@ -1,0 +1,14 @@
+The webpage at `http://host.docker.internal:3000/about` contains the following content:
+
+### Summary
+The "About" page provides a simple description stating, "This is the about page." It includes a single image, the Vercel logo, referenced via the URL `/vercel.svg`.
+
+### Image Metadata Inspection
+The image referenced is:
+- **URL**: `/vercel.svg`
+- **Relative Path**: `/vercel.svg`
+- **Resolved URL**: `http://host.docker.internal:3000/vercel.svg`
+
+Since the provided content does not contain any actual image file data or metadata (such as dimensions, MIME type, or file size), no additional metadata could be extracted from the image itself. The metadata is limited to the HTML attributes and path information.
+
+No further details about the image (e.g., size, format, or content) are available in the provided response. To retrieve actual image metadata, the image file would need to be fetched and analyzed, which is outside the scope of the current HTML content.

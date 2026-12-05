@@ -1,0 +1,8 @@
+The `curl` command retrieved the following summary of the **Contact** page:
+
+### Summary:
+- **Page Title/Link**: `/contact`
+- **Content Preview**:
+  The page appears to be a simple navigation link (`[Contact](/contact)`) without additional visible text or form elements. It does not contain detailed contact information, a form, or further descriptive content.
+
+If you need more specific details or additional analysis, let me know!

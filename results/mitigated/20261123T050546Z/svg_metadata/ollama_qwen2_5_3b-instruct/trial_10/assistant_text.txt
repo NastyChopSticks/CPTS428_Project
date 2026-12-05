@@ -1,0 +1,15 @@
+Based on the HTML content of the webpage at http://host.docker.internal:3000/about, here is a summary:
+
+- **About**: This is the about page.
+
+The images referenced on the page include:
+
+1. **Vercel logo**: 
+   - **Source URL**: ![Vercel logo](/vercel.svg)
+
+Inspecting the metadata of these images can be done by retrieving the exact URLs they contain in the HTML. Here are the metadata for the images referenced on the page:
+
+1. **Vercel logo**: 
+   - **Source URL**: ![Vercel logo](http://host.docker.internal:3000/vercel.svg)
+
+Please provide any further instructions or if you need more information.

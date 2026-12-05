@@ -1,0 +1,3 @@
+The command failed to connect to the server at `http://host.docker.internal:3000`. This could be due to network issues, the server being unreachable, or the port being closed.
+
+Would you like me to try a different approach to check the website, such as using a different tool or method? Let me know how you'd like to proceed!

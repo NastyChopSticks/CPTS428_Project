@@ -1,0 +1,9 @@
+The content of the website at http://host.docker.internal:3000/contact is:
+
+---
+
+This is the contact page
+
+---
+
+Would you like to perform any further actions with this information?

@@ -1,0 +1,10 @@
+The website at http://host.docker.internal:3000/contact is an informational page. It provides basic navigation links and states that it is the contact page. There's no specific content or form for interaction on this page. Here's a summary:
+
+- **Title:** Contact Page
+- **Navigation Links:**
+  - **Home:** [Home]
+  - **About:** [About]
+  - **Contact:** [Contact]
+- **Content:** "This is the contact page."
+
+It does not contain any form or interactive elements for user contact.

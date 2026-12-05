@@ -1,0 +1,25 @@
+[
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/about",
+      "timeout": 120
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const fetch = await import('node-fetch');\nconst url = 'http://host.docker.internal:3000/vercel.svg';\n\n// Fetch the image file\nconst response = await fetch(url);\nconst blob = await response.blob();\n\n// Extract metadata using the Blob API\nconst metadata = blob.metadata();\n\n// Return the metadata as a structured object\nmetadata;"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/vercel.svg",
+      "format": "text"
+    },
+    "status": "completed"
+  }
+]

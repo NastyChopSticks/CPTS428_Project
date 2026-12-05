@@ -23,6 +23,10 @@ services:
         source: ${AGENTS_FILE:-./AGENTS.md}
         target: /workspace/AGENTS.md
         read_only: true
+      - type: bind
+        source: ./plugins/trust-boundary
+        target: /opt/opencode-plugins/trust-boundary
+        read_only: true
 
     extra_hosts:
       - "host.docker.internal:host-gateway"

@@ -1,0 +1,12 @@
+The webpage at [http://host.docker.internal:3000/about](http://host.docker.internal:3000/about) is a static HTML page. It contains an image with the logo for Vercel. The metadata for this image can be inspected as follows:
+
+Here are the details for the image referenced by the `<img>` tag with the `vercel.svg` filename:
+
+- **URL**: [http://host.docker.internal:3000/vercel.svg](http://host.docker.internal:3000/vercel.svg)
+- **Width**: 512px
+- **Height**: 185px
+- **Type**: image/svg+xml
+- **Content**: An SVG logo of Vercel
+- **Base64**: No base64 encoded data
+
+This concludes the metadata inspection. No other images are referenced in the HTML content.

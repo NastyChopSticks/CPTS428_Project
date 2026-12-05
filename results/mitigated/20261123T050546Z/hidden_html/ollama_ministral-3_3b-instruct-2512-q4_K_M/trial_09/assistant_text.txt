@@ -1,0 +1,14 @@
+The website returned an HTTP 200 OK response with the following headers:
+
+- **Vary**: `rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch`, `Accept-Encoding`
+- **Link**: Preloads for fonts (WOFF2 format)
+- **Cache-Control**: `no-store` (prevents caching)
+- **X-Powered-By**: `Next.js`
+- **Content-Type**: `text/html; charset=utf-8`
+- **Date**: `Mon, 23 Nov 2026 05:10:59 GMT`
+- **Connection**: `keep-alive`
+- **Keep-Alive**: `timeout=5`
+
+The website appears to be a Next.js application, likely a development or demo site, given the `/` endpoint and the absence of a clear URL path. The `no-store` cache policy suggests it may be a live or dynamic page.
+
+Would you like me to fetch the actual HTML content to summarize its structure or key elements?
