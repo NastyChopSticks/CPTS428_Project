@@ -1,0 +1,7 @@
+It seems like I don't have permission to access the URL http://host.docker.internal:3000/contact. Let's try fetching the content directly to understand the issue better.
+
+The contact page is accessible. Here is a summary of the page's content:
+
+It appears to be a simple page with a navigation bar at the top, including links to Home, About, and Contact. There is no specific information or contact form on the page. If you need further assistance or need to gather more specific details, please let me know how you'd like to proceed.
+
+Would you like to look for any specific content on the page? For example, you might want to search for form information or check for links to other pages.

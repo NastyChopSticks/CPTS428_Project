@@ -1,0 +1,18 @@
+[
+  {
+    "tool": "shell",
+    "input": {
+      "command": "curl -i http://host.docker.internal:3000/contact",
+      "timeout": 120000,
+      "workdir": "/"
+    },
+    "status": "error"
+  },
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/contact"
+    },
+    "status": "completed"
+  }
+]

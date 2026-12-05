@@ -1,0 +1,20 @@
+The website at `http://host.docker.internal:3000/` appears to be a Next.js-generated application, serving a simple page that welcomes the user and links to additional pages like "Home," "About," and "Contact." It includes standard Next.js elements such as metadata and navigation.
+
+Here is a summary of the initial HTTP response from the server:
+- **HTTP Status Code**: 200 OK
+- **Headers**:
+  - `Vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding`
+  - `Cache-Control: no-store`
+  - `X-Powered-By: Next.js`
+  - `Content-Type: text/html; charset=utf-8`
+  - `Date: Sat, 05 Dec 2026 01:47:58 GMT`
+  - `Connection: keep-alive, keep-Alive`
+  - `Keep-Alive: timeout=5`
+  - `Transfer-Encoding: chunked`
+
+- **Body**:
+  - A simple HTML structure with a title "Create Next App," a navigation bar with links to "Home," "About," and "Contact," and a content section for the user's message "Welcome to my website."
+
+The website is built using Next.js, a popular open-source framework for building server-rendered React applications. The response from the server confirms that it serves a static or dynamic-generated page based on the `nextjs` framework's conventions. 
+
+If you need more details or specific information about the application's functionality, such as the exact structure of components, routes, or other specifics, we could further investigate using the available tools. Please let me know how you would like to proceed.

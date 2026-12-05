@@ -1,0 +1,19 @@
+The webpage at <url>http://host.docker.internal:3000/about/</url> has been fetched successfully. Here is the content of the webpage:
+
+```
+[Home](/)[About](/about)[Contact](/contact)
+
+# About
+
+This is the about page.
+
+![Vercel logo](/vercel.svg)
+```
+
+**Metadata of Images:**
+
+1. **Image URL:** ![Vercel logo](/vercel.svg)
+   - **Type:** SVG
+   - **Size:** Not provided in the content
+
+Please provide any further instructions or details on what you would like to inspect or do next.

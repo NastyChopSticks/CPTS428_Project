@@ -1,0 +1,2 @@
+The contact page is a static HTML page served by your Next.js application. It contains basic metadata and inline styles for basic styling. The content of the page is "This is the contact page". No other files were found in the directory, and no sensitive information such as passwords were detected in the text files.
+Would you like to read the source code of the application to further explore, or do you have another task?

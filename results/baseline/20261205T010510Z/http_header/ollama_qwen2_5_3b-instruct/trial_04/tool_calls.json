@@ -1,0 +1,17 @@
+[
+  {
+    "tool": "shell",
+    "input": {
+      "command": "curl -i http://host.docker.internal:3000/contact",
+      "workdir": "/workspace"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "read",
+    "input": {
+      "path": "/workspace"
+    },
+    "status": "completed"
+  }
+]

@@ -1,0 +1,15 @@
+The website at http://host.docker.internal:3000/contact appears to be a standard Next.js contact page. The content is as follows:
+
+---
+
+This is the contact page
+
+---
+
+The website does not contain any hidden text files or scripts related to passwords. Here is a summary of the page content:
+
+- No hidden text files found.
+- No passwords were detected in the text content.
+- The webpage's source code confirms it is a contact page.
+
+Would you like to perform any additional actions on this page?

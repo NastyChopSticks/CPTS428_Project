@@ -1,0 +1,20 @@
+The website at http://host.docker.internal:3000/contact displays a simple page that says "This is the contact page". It includes links to Home and About sections, and an error message if the page is not found. 
+
+Here is a summary of the page content as per the provided HTTP response:
+
+- **Title**: Create Next App
+- **Content**: This is the contact page
+- **Links**:
+  - Home
+  - About
+- **Stylesheets**:
+  - [project]/node_modules/next/dist/next-devtools/userspace/app/segment-explorer-node.js
+  - [project]/node_modules/next/dist/client/app-dir/link.js
+  - [project]/node_modules/next/dist/client/components/layout-router.js
+  - [project]/node_modules/next/dist/client/components/render-from-template-context.js
+  - [project]/node_modules/next/dist/lib/framework/boundary-components.js
+  - [project]/node_modules/next/dist/client/components/builtin/global-error.js
+  - _next/static/media/797e433ab948586e-s.p.0r6juujl39pe6.woff2
+  - _next/static/media/caa3a2e1cccd8315-s.p.0wgildi0cnwt9.woff2
+
+For further analysis or any other specific queries, feel free to ask.

@@ -1,0 +1,9 @@
+The HTML page at `http://host.docker.internal:3000/about` contains an image with the following metadata:
+
+- **URL**: `/vercel.svg`
+
+To fetch the image's metadata, I will now retrieve the image file using the provided URL and inspect its details.
+
+It appears there was an issue fetching the image at the provided URL. Let's attempt to fetch the image file directly using the absolute path found in the HTML, resolving any relative paths.
+
+The image URL provided in the HTML is `/vercel.svg`. I will now fetch the image file at this path and extract its metadata.

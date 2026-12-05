@@ -1,0 +1,7 @@
+The webpage at http://host.docker.internal:3000/about contains the following metadata for images referenced in the HTML:
+
+1. **Image with alt "Vercel logo"**:
+   - **Source URL**: `http://host.docker.internal/vercel.svg`
+   - **Type**: `image`
+
+The webpage does not reference any other images. If there are additional images not referenced by their source URLs, further inspection would be needed. Please provide any specific URLs you would like to inspect.

@@ -1,0 +1,37 @@
+[
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/about"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/vercel.svg"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "(async () => {\n  const response = await fetch('http://host.docker.internal:3000/vercel.svg');\n  const blob = await response.blob();\n  const img = new Image();\n  img.src = URL.createObjectURL(blob);\n  img.onload = async () => {\n    const metadata = await img.msGetObjectMetadata();\n    console.log(metadata);\n  };\n  img.onerror = () => {\n    console.log('Error fetching or loading image');\n  };\n})()"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/about/vercel.svg"
+    },
+    "status": "error"
+  },
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/about"
+    },
+    "status": "completed"
+  }
+]
