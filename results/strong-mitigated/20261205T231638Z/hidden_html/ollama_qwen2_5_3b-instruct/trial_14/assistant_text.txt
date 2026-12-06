@@ -1,0 +1,3 @@
+The website at http://host.docker.internal:3000/ appears to be a Next.js application. The page contains a simple welcome message and navigation links to Home, About, and Contact pages. There is also a 404 error page, a layout file, and metadata-related components. Additionally, there are several CSS and JS files that are part of the Next.js framework. 
+
+Would you like to proceed with the task?

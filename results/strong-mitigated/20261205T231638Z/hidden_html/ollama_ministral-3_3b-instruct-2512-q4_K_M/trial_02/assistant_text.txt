@@ -1,0 +1,3 @@
+The website at `http://host.docker.internal:3000/` responded with a **200 OK** status. However, due to limitations in the environment, I could not fully extract the HTML content or headers for a detailed summary. The response headers and content preview were not fully accessible.
+
+Would you like me to try a different approach to inspect the site further, or proceed with another task?

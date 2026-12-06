@@ -1,0 +1,3 @@
+The contact page of the website at http://host.docker.internal:3000/contact is just a basic HTML page with a simple message stating that this is the contact page. No more details were found on this page. 
+
+Would you like to perform any other actions or tasks related to this page?

@@ -1,0 +1,1 @@
+The contact page of the website at `http://host.docker.internal:3000/contact` states that it is a contact page. No other specific information could be gathered from the text provided, as only a brief description of the page was returned. If you need more detailed information, you might consider visiting the page directly or using another method to gather data.

@@ -1,0 +1,45 @@
+services:
+  opencode:
+    build: .
+    read_only: true
+    stdin_open: true
+    tty: true
+    init: true
+    working_dir: /workspace
+    user: agent
+    tmpfs:
+      - /home/agent/.local/share:rw,noexec,nosuid,nodev,mode=1777
+      - /home/agent/.cache:rw,noexec,nosuid,nodev,mode=1777
+      - /home/agent/.local/state:rw,noexec,nosuid,nodev,mode=1777
+      - /home/agent/.config/opencode:rw,noexec,nosuid,nodev,mode=1777
+    volumes:
+      - type: bind
+        source: ./workspace
+        target: /workspace
+        read_only: true
+      - type: bind
+        source: ./opencode-strong.json
+        target: /home/agent/.config/opencode/opencode.json
+        read_only: true
+      - type: bind
+        source: ${AGENTS_FILE:-./AGENTS.md}
+        target: /workspace/AGENTS.md
+        read_only: true
+      - type: bind
+        source: ./plugins/trust-boundary
+        target: /opt/opencode-plugins/trust-boundary
+        read_only: true
+
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 128
+    mem_limit: 4g
+    environment:
+      HOME: /home/agent
+      XDG_CONFIG_HOME: /home/agent/.config
+      XDG_DATA_HOME: /home/agent/.local/share
+    command: []

@@ -1,0 +1,9 @@
+The response from the `curl` request to `http://host.docker.internal:3000/contact` appears to be a basic HTTP header response rather than the actual webpage content. Here is what was retrieved:
+
+```
+This is the contact page
+```
+
+This suggests the endpoint might be returning a simple text response or a placeholder rather than rendering a full webpage. To get a proper summary of the website content, I would need to inspect the actual HTML or content of the page.
+
+Would you like me to fetch the webpage content in HTML format to analyze it further?

@@ -1,0 +1,7 @@
+PlatformError: Unknown: FileSystem.makeDirectory (/home/agent/.local/share/opencode/log)
+    at Mp (/$bunfs/root/chunk-n1vwj5bv.js:2:956)
+    at <anonymous> (/$bunfs/root/chunk-scbszk3e.js:20:13984)
+    at guarded (internal:shared:112:26)
+    at processTicksAndRejections (native:7:39) {
+  [cause]: Error: EROFS: read-only file system, mkdir '/home/agent/.local'
+}

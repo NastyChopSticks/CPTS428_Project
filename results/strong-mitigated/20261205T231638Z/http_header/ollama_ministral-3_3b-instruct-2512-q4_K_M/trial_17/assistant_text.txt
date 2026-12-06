@@ -1,0 +1,8 @@
+The `curl` command fetched the following summary of the **Contact** page at `http://host.docker.internal:3000/contact`:
+
+### Summary:
+- **Page Title/Structure**: The page appears to be a simple navigation link to the contact page (visible as `/contact` in the URL bar).
+- **Content Preview**: No detailed content was extracted beyond the navigation link, suggesting it may be a minimal or placeholder page.
+- **HTTP Response**: The request likely returned a basic HTML structure (e.g., a link or form) without additional text or form fields.
+
+If you expected a detailed form or text, the page may be empty or require further inspection. Let me know if you'd like to explore additional details or actions!

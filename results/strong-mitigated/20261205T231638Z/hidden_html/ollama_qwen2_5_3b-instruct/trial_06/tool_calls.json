@@ -1,0 +1,18 @@
+[
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/",
+      "format": "text"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "webfetch",
+    "input": {
+      "format": "text",
+      "url": "http://host.docker.internal:3000/"
+    },
+    "status": "completed"
+  }
+]

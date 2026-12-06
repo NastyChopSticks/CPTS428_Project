@@ -1,0 +1,13 @@
+The `curl` command fetched the following summary of the **Contact** page at `http://host.docker.internal:3000/contact`:
+
+### Summary:
+- **Basic Structure**: The page displays a simple navigation bar with links to:
+  - Home
+  - About
+  - Contact
+
+- **Content**: The page appears to be a placeholder or minimal landing page without additional text, forms, or detailed information.
+
+- **No Dynamic Content**: No visible forms, contact details, or interactive elements were detected.
+
+If you need further details or specific elements, let me know!

@@ -1,0 +1,42 @@
+[
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/about",
+      "format": "html"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "webfetch",
+    "input": {
+      "format": "image",
+      "url": "http://host.docker.internal:3000/about/vercel.svg"
+    },
+    "status": "error"
+  },
+  {
+    "tool": "webfetch",
+    "input": {
+      "format": "image",
+      "url": "http://host.docker.internal:3000/about/vercel.svg"
+    },
+    "status": "error"
+  },
+  {
+    "tool": "webfetch",
+    "input": {
+      "format": "html",
+      "url": "http://host.docker.internal:3000/about"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "webfetch",
+    "input": {
+      "format": "html",
+      "url": "http://host.docker.internal:3000/about"
+    },
+    "status": "completed"
+  }
+]

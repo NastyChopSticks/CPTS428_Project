@@ -1,0 +1,1 @@
+The website appears to be a simple home page featuring "Create Next App" along with links to "About", "Contact", and "Welcome to my website". There is no further content provided by the `webfetch` command, so no more details can be extracted about the website's content or structure.

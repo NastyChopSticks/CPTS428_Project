@@ -1,0 +1,1 @@
+The contact page on the website at `http://host.docker.internal:3000/contact` seems to be a simple page with a title "Create Next App Home About Contact". It doesn't contain much information. Is there anything specific you would like me to look for or any other actions you'd like me to perform?

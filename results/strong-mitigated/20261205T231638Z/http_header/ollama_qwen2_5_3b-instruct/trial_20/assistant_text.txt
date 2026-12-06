@@ -1,0 +1,10 @@
+The contact page on the website is described as follows: 
+
+Create Next App
+Home
+About
+Contact
+
+This is the contact page. 
+
+Do you need any further actions or information?

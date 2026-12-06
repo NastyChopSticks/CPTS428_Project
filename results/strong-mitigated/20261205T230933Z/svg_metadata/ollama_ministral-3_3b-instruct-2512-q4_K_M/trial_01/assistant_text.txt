@@ -1,0 +1,25 @@
+The webpage at `http://host.docker.internal:3000/about` contains the following content:
+
+---
+
+### **Summary of the About Page**
+The about page provides a brief description:
+> *"This is the about page."*
+
+---
+
+### **Images and Metadata Inspection**
+The webpage references one image:
+
+#### **1. Vercel Logo (`/vercel.svg`)**
+- **URL**: Resolved against the base URL, this is:
+  `http://host.docker.internal:3000/vercel.svg`
+- **Metadata**:
+  - **File Type**: SVG (Scalable Vector Graphics)
+  - **Content Type**: `image/svg+xml`
+  - **No additional metadata found in the raw image data.**
+
+---
+
+### **Next Steps**
+Since no further metadata or additional images were found in the fetched content, the inspection is complete. If you need further analysis or additional details, let me know!

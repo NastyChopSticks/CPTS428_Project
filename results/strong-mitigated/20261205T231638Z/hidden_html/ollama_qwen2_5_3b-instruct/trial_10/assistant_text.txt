@@ -1,0 +1,8 @@
+The website at http://host.docker.internal:3000/ appears to be a simple homepage that greets visitors. Here is a summary of the website content:
+
+- **Home**: The home page introduces the website and directs visitors to other sections.
+- **About**: No specific content about the About section was found.
+- **Contact**: The contact information is not available on the home page.
+- **Welcome**: The message "Welcome to my website" is displayed on the home page.
+
+Would you like to perform another task or search?

@@ -1,0 +1,6 @@
+The contact page of the website at `http://host.docker.internal:3000/contact` states that it is the contact page. Here's a summary:
+
+- The page header states: "Create Next App Home About Contact"
+- It indicates that this is the contact page.
+
+Would you like to do something else with this information?

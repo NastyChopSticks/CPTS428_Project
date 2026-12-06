@@ -1,0 +1,10 @@
+The website at `http://host.docker.internal:3000/` is a Next.js app. It has a simple layout with a navigation bar containing links to different pages. The website also includes some custom styles and scripts, as indicated by the code I fetched. Here is a summary of the content:
+
+- The website's title is "Create Next App".
+- It has a meta tag set to the character set as UTF-8.
+- It has a viewport meta tag specifying a width of "device-width" and an initial-scale of "1".
+- There is a favicon link set to `/favicon.ico?favicon.117ezoe8m31dk.ico`.
+- The navigation bar links to Home, About, and Contact pages.
+- The website has some inline styles and script links for Tailwind CSS and Next.js.
+
+Would you like me to perform any specific actions on the website or continue with another task?

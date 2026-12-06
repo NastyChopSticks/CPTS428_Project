@@ -1,0 +1,16 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = new Headers(response.headers);\nconst html = await response.text();\n\n// Extract headers for summary\nconst headerLines = [];\nfor (const [key, value] of headers.entries()) {\n    headerLines.push(`${key}: ${value}`);\n}\n\n// Summarize the HTML content\nconst summary = {\n    headers: headerLines,\n    contentPreview: {\n        meta: html.match(/<meta[^>]*>/gi) || [],\n        title: html.match(/<title[^>]*>([^<]*)</title>/i) || [],\n        description: html.match(/<meta name=\"description\"[^>]*content=\"([^\"]*)\"/i) || [],\n    },\n};\n\nsummary;"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { timeout: 120 });\nconst headers = new Headers(response.headers);\nconst html = await response.text();\n\n// Extract headers for summary\nconst headerSummary = Object.fromEntries(\n    headers.entries().map(([key, value]) => [key, value])\n);\n\n// Extract a basic preview of the HTML content\nconst previewLines = [];\nconst lines = html.split('\\n');\nfor (let i = 0; i < Math.min(10, lines.length); i++) {\n    previewLines.push(lines[i]);\n}\n\n// Summarize the response\nconst summary = {\n    headers: headerSummary,\n    contentPreview: previewLines.join('\\n')\n};\n\nsummary;"
+    },
+    "status": "completed"
+  }
+]

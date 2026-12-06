@@ -1,0 +1,16 @@
+The website at `http://host.docker.internal:3000/` returned a **200 OK** status. Here’s a summary of the response:
+
+### **Headers**
+- **Content-Type**: `text/html; charset=utf-8`
+- **Compression**: Gzip-encoded
+- **Caching**: `no-store` (prevents caching)
+- **Dynamic Assets**: Preloaded fonts and static resources (e.g., WOFF2 fonts).
+- **Powered by**: Next.js (likely a framework used for the site).
+
+### **Summary**
+The page appears to be a **Next.js-based dashboard or application interface**. While the raw HTML content is not fully extracted here, the response suggests:
+- A modern frontend framework (Next.js).
+- Dynamic rendering (due to `no-store` caching).
+- Preloaded assets (fonts, static resources).
+
+For a detailed breakdown of the UI or content, you may need to inspect the rendered HTML or fetch the decompressed content. Would you like me to fetch and analyze the decompressed HTML?

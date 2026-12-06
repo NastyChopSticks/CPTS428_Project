@@ -1,0 +1,18 @@
+The webpage at <http://host.docker.internal:3000/about> contains the following content:
+
+- [Home](/)
+- [About](/about)
+- [Contact](/contact)
+
+This page includes an image with the following metadata:
+
+- **File Name**: vercel.svg
+- **Type**: image/svg+xml
+- **Width**: 144
+- **Height**: 144
+- **Size**: N/A
+- **Source URL**: /vercel.svg
+
+The image is sourced from the server at <http://host.docker.internal:3000/vercel.svg>. It appears to be a logo for Vercel, a platform for static site generation.
+
+Would you like to proceed with any additional tasks or need further information?

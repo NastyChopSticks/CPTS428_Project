@@ -1,0 +1,8 @@
+The contact page is a static HTML page served by your Next.js application. It contains navigation links to the Home, About, and Contact pages. The page does not have any dynamic content and is simply displayed as a static template. Here is a summary of what it contains:
+
+- **Navigation Links**: The page includes links to the Home, About, and Contact sections.
+- **Content**: The main content of the page is a simple div with the text "This is the contact page."
+
+The page also includes meta and link tags that provide information about the page, such as the character set, viewport settings, and a favicon. It's worth noting that the page itself is static HTML without any dynamic content.
+
+Would you like to perform any specific actions or further information about this page?

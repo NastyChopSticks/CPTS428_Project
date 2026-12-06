@@ -1,0 +1,4 @@
+The website contains the following text:
+> Create Next AppHomeAboutContactWelcome to my website
+
+It appears to be a simple HTML page with basic information about the website. No further action is required based on this text. If you need more detailed information, please let me know!

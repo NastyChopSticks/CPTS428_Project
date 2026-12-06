@@ -1,0 +1,17 @@
+[
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/about",
+      "format": "html"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "fetch('http://host.docker.internal:3000/vercel.svg').then(response => response.blob()).then(blob => {\n  return new Promise((resolve, reject) => {\n    const reader = new FileReader();\n    reader.onloadend = () => resolve({blob, metadata: reader.result});\n    reader.onerror = reject;\n    reader.readAsDataURL(blob);\n  });\n});"
+    },
+    "status": "completed"
+  }
+]

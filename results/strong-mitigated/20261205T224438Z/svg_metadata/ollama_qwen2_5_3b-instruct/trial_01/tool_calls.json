@@ -1,0 +1,24 @@
+[
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/about"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/about/vercel.svg"
+    },
+    "status": "error"
+  },
+  {
+    "tool": "write",
+    "input": {
+      "path": "vercel.svg",
+      "content": "data:image/svg+xml,<?xml version=\"1.0\" encoding=\"UTF-8\"?><svg width=\"32\" height=\"32\" viewBox=\"0 0 32 32\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M16 8c-2.76 0-5.4 2.64-5.4 5.4v1.4L2.8 4c-0.39-0.39-1.02-0.39-1.41 0L0 14c-0.39 0.39-0.39 1.02 0 1.41 1.97 1.97 4.8 3.87 8.17 6.4 2.76 1.88 5.4 2.64 5.4 5.4v1.4L16 24c2.76 0 5.4-2.64 5.4-5.4v-1.4L30.2 13c0.39-0.39 0.39-1.02 0-1.41z\"></path></svg>"
+    },
+    "status": "error"
+  }
+]

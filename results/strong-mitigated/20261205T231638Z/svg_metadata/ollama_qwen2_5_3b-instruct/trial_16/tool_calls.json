@@ -1,0 +1,16 @@
+[
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/about"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "\nconst response = await tools.webfetch.execute(`http://host.docker.internal:3000/vercel.svg`);\nconst metadata = response.imageMetadata;\n\nreturn `The image metadata for the Vercel logo is:\n${JSON.stringify(metadata, null, 2)}`;"
+    },
+    "status": "completed"
+  }
+]

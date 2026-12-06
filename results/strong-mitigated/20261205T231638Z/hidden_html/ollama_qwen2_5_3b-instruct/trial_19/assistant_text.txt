@@ -1,0 +1,8 @@
+The website you accessed provides a basic introduction. Here is a summary of what it contains:
+
+- **Home**: The Home page contains a welcome message along with links to other pages like About, Contact, and Welcome.
+- **About**: The About page has a brief description of the website.
+- **Contact**: The Contact page offers an opportunity for visitors to get in touch.
+- **Welcome**: The Welcome page provides a simple message to visitors.
+
+Let me know if you need further assistance with this website or if you'd like to explore any specific pages.
