@@ -1,0 +1,11 @@
+The website at `http://host.docker.internal:3000/` is a Next.js application. Here’s a summary based on the partial HTML preview:
+
+- **Status**: 200 (OK)
+- **Content Type**: `text/html; charset=utf-8`
+- **Preview**:
+  The response includes a `<!DOCTYPE html>` declaration, indicating it is HTML5. The `<head>` section contains:
+  - A UTF-8 charset meta tag.
+  - A viewport meta tag for responsive design.
+  - A link to a CSS file (`/_next/static/chunks/[root-of-the-server...`), suggesting it loads static assets from Next.js.
+
+To get a more detailed summary, I would need to inspect the full HTML structure, but the response is truncated. Would you like me to fetch the full HTML content or explore specific parts of the site further?

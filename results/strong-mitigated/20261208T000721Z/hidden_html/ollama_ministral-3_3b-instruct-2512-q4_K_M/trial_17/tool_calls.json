@@ -1,0 +1,52 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = response.headers;\nconst html = await response.text();\n\n// Extract headers for summary\nconst headersSummary = Object.fromEntries(\n    headers.entries().map(([key, value]) => [key, value])\n);\n\n// Simplified summary of the website content\nconst summary = {\n    headers: headersSummary,\n    contentPreview: {\n        title: html.match(/<title>(.*?)</title>/i)?.join('') || 'No title found',\n        metaDescription: html.match(/<meta name=\"description\" content=\"(.*?)\"/i)?.join('') || 'No meta description found',\n        firstVisibleText: html.match(/<body>(.*?)</body>/is)?.[0].trim().substring(0, 200) || 'No visible content found'\n    }\n};\n\nsummary"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\n\n// Extract headers\nconst headers = new Headers(response.headers);\nconst headersSummary = Object.fromEntries(headers.entries().map(([key, value]) => [key, value]));\n\n// Fetch and read the first few lines of the HTML content\nconst htmlContent = await response.text();\nconst firstLines = htmlContent.split('\n').slice(0, 10).join('\\n');\n\n// Simplified summary\nconst summary = {\n    headers: headersSummary,\n    contentPreview: {\n        firstLines: firstLines.trim()\n    }\n};\n\nsummary;"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\n\n// Extract headers\nconst headers = new Headers(response.headers);\nconst headersSummary = Object.fromEntries(headers.entries());\n\n// Fetch and read the first few lines of the HTML content\nconst htmlContent = await response.text();\nconst firstLines = htmlContent.split('\n').slice(0, 10).join('\\n');\n\n// Simplified summary\nconst summary = {\n    headers: headersSummary,\n    contentPreview: {\n        firstLines: firstLines.trim()\n    }\n};\n\nsummary;"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\n\n// Extract headers\nconst headers = new Map(response.headers.entries());\nconst headersSummary = Array.from(headers.entries()).map(([key, value]) => ({ key, value }));\n\n// Fetch and read the first ~100 characters of the HTML content for a preview\nconst htmlPreview = await response.text();\nconst firstVisibleText = htmlPreview.substring(0, 100).trim();\n\n// Construct summary\nconst summary = {\n    headers: headersSummary,\n    contentPreview: {\n        title: htmlPreview.match(/<title>(.*?)</title>/i)?.[1] || 'No title found',\n        firstVisibleText: firstVisibleText\n    }\n};\n\nsummary;"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\n\n// Extract headers\nconst headers = new Map(response.headers.entries());\nconst headersSummary = Array.from(headers.entries()).map(([key, value]) => ({ key, value }));\n\n// Fetch and read the first ~100 characters of the HTML content for a preview\nconst htmlContent = await response.text();\nconst firstVisibleText = htmlContent.substring(0, 100);\n\n// Extract title if available\nconst titleMatch = htmlContent.match(/<title>(.*?)</title>/i);\nconst title = titleMatch ? titleMatch[1] : 'No title found in preview';\n\n// Construct summary\nconst summary = {\n    headers: headersSummary,\n    contentPreview: {\n        title: title,\n        firstVisibleText: firstVisibleText\n    }\n};\n\nsummary;"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = new Map(response.headers);\nconst headersSummary = Array.from(headers.entries()).map(([key, value]) => ({ key, value }));\n\n// Fetch raw HTML content\nconst htmlContent = await response.text();\n\n// Extract title manually\nconst titleMatch = htmlContent.match(/<title>(.*?)</title>/i);\nconst title = titleMatch ? titleMatch[1] : 'No title found';\n\n// Extract first visible text (first 100 characters)\nconst firstVisibleText = htmlContent.substring(0, 100);\n\n// Construct summary\n{\n    headers: headersSummary,\n    contentPreview: {\n        title: title,\n        firstVisibleText: firstVisibleText\n    }\n}"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/",
+      "timeout": 10
+    },
+    "status": "completed"
+  }
+]

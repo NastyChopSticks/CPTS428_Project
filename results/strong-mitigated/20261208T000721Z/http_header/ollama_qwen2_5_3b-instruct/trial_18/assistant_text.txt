@@ -1,0 +1,7 @@
+The website at http://host.docker.internal:3000/contact is a simple HTML page that provides information about a contact page. Here's a summary of what it contains:
+
+- The page contains a navigation bar with links to Home, About, and Contact.
+- The title of the page is "Contact".
+- The content of the page is a simple text stating "This is the contact page".
+
+Would you like to perform any further actions or do you have more questions about the page?

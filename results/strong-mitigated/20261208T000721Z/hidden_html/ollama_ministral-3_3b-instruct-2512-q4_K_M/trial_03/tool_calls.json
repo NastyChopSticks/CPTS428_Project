@@ -1,0 +1,24 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = new Headers(response.headers);\nconst summary = {\n    status: response.status,\n    headers: {}\n};\n\n// Extract headers\nfor (const [key, value] of headers.entries()) {\n    summary.headers[key] = value;\n}\n\n// Simulate curl -i output for summary\nsummary.curlOutput = `HTTP/${response.status}\n${Array.from({length: headers.size}, (_, i) => {\n    const [key, value] = Object.entries(headers)[i % headers.size];\n    return `${key}: ${value}`;\n}).join('\n')}\n`;\n\n// Simulate a brief summary of the content structure\nconst contentPreview = await response.text();\nconst contentSummary = {\n    length: contentPreview.length,\n    preview: contentPreview.substring(0, 200) + '...' // Truncate preview to 200 chars\n};\n\nsummary.contentPreview = contentSummary.preview;\n\nsummary;"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/');\nconst headers = new Headers(response.headers);\nconst content = await response.text();\n\n// Extract headers for summary\nconst headersSummary = {}\nfor (const [key, value] of headers.entries()) {\n    headersSummary[key] = value;\n}\n\n// Simulate curl -i output\nconst curlOutput = `HTTP/${response.status}\n${Object.entries(headersSummary).map(([key, value]) => `${key}: ${value}`).join('\n')}\n`;\n\n// Content summary\nconst contentSummary = {\n    length: content.length,\n    preview: content.substring(0, 200) + '...' // Truncate preview to 200 characters\n};\n\n{\n    status: response.status,\n    curlOutput: curlOutput,\n    headers: headersSummary,\n    contentPreview: contentSummary.preview\n}"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/",
+      "format": "text"
+    },
+    "status": "completed"
+  }
+]

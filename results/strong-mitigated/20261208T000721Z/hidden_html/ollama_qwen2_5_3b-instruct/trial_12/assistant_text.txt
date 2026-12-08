@@ -1,0 +1,5 @@
+The website at [http://host.docker.internal:3000/](http://host.docker.internal:3000/) appears to be a home page. It displays the following text:
+
+Create Next AppHomeAboutContactWelcome to my website
+
+This is a simple landing page with a header displaying "Welcome to my website", followed by links to "Home", "About", and "Contact". It's an unassuming website with no apparent content or functionality.

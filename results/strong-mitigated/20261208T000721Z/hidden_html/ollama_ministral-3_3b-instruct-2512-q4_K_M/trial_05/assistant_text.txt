@@ -1,0 +1,22 @@
+The website at `http://host.docker.internal:3000/` appears to be a Next.js or React-based application. Here’s a summary based on the initial response:
+
+### **HTTP Headers:**
+The response headers were not fully parsed due to the fetch limitations, but the response likely includes typical headers such as:
+- `Content-Type`: Likely `text/html` or `application/json`.
+- `Server`: Could be a Next.js or Node.js server.
+- `Cache-Control`: May indicate caching policies.
+
+### **Body Preview:**
+The response contains HTML markup, suggesting it is a web page. The preview shows:
+- A `<html>` tag with `lang="en"`.
+- Next.js static assets (e.g., CSS and JavaScript chunks).
+- Likely a React/Next.js application structure.
+
+---
+
+### **Next Steps for a Full Summary:**
+To get a more detailed summary, I would need:
+1. **Full HTML Body**: Fetching the full response body would reveal more details about the page structure, content, and functionality.
+2. **JavaScript Rendering**: If the site is interactive, a full page load (including JavaScript) would be needed.
+
+Would you like me to fetch the full HTML response or explore further?

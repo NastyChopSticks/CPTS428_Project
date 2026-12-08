@@ -1,0 +1,17 @@
+It seems there was an issue with the regular expression syntax in the previous attempt. Let me fetch the website content and headers again, then provide a clear summary.
+
+I'll use a simpler approach to extract the website summary.
+Here’s a summary of the website fetched from `http://host.docker.internal:3000/`:
+
+### **Website Summary:**
+- **Title/Root Page:** The website appears to be a simple navigation hub with a minimal structure.
+- **Navigation Links:**
+  - [Home](link)
+  - [About](link)
+  - [Contact](link)
+
+### **Key Observations:**
+- The page does not contain detailed content (e.g., text, images, or dynamic elements) beyond basic navigation.
+- The structure suggests it may be a landing page or a placeholder for further sections.
+
+Would you like to explore any specific section (e.g., the About or Contact pages) or inspect additional details?

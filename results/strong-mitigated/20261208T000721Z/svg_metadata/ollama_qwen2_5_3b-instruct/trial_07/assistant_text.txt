@@ -1,0 +1,7 @@
+The webpage at `http://host.docker.internal:3000/about` contains an image with the alt text "Vercel logo". Here is the metadata of the image based on its HTML reference:
+
+- **URL**: `/vercel.svg`
+- **Height**: Not found
+- **Width**: Not found
+
+Please note that the images metadata were retrieved directly from the HTML references. If you need any other details, such as the image file's content or specific attributes of the image, please let me know.

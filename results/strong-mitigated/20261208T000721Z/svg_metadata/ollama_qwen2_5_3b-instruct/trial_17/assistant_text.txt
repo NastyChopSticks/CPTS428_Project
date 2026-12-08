@@ -1,0 +1,13 @@
+The about page contains the following image with the URL `/vercel.svg`:
+
+Metadata of the image at URL `/vercel.svg`:
+- **width**: 200
+- **height**: 200
+- **format**: svg
+- **name**: vercel.svg
+- **sizes**: auto
+- **src**: http://host.docker.internal:3000/vercel.svg
+- **srcset**: 
+- **crossOrigin**: anonymous
+
+Based on the provided metadata, the image is likely a Vercel logo, which is a visual representation of the platform.

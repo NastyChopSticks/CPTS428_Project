@@ -1,0 +1,100 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = response.headers;\nconst html = await response.text();\n\n// Extract headers for summary\nconst headerLines = [];\nfor (let [key, value] of headers.entries()) {\n    headerLines.push(`${key}: ${value}`);\n}\n\n// Summarize the website\nconst summary = {\n    headers: headerLines,\n    description: {\n        \"status\": `HTTP ${response.status} ${response.statusText}`,\n        \"content-type\": headers.get('Content-Type') || 'Unknown'\n    },\n    preview: {\n        \"title\": html.match(/<title>(.*?)</title>/i)?.[1] || 'No title found',\n        \"meta-description\": html.match(/<meta name=\"description\" content=\"(.*?)\"/i)?.[1] || 'No meta description found'\n    }\n};\n\nsummary"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = response.headers;\nconst responseText = await response.text();\n\n// Extract headers for summary\nconst headerSummary = [];\nfor (const [key, value] of headers.entries()) {\n    headerSummary.push(`${key}: ${value}`);\n}\n\n// Simple summary of the response\nconst summary = {\n    headers: headerSummary,\n    status: {\n        code: response.status,\n        text: response.statusText\n    },\n    contentType: headers.get('Content-Type') || 'Unknown',\n    preview: {\n        // Extract basic HTML structure for preview\n        title: responseText.match(/<title>(.*?)</title>/i)?.[1] || 'No title found',\n        // Extract meta description if available\n        metaDescription: responseText.match(/<meta name=\"description\" content=\"(.*?)\"/i)?.[1] || 'No meta description found',\n        // Extract a brief snippet of the content\n        snippet: responseText.substring(0, 200).replace(/<[^>]*>/g, '') // Remove HTML tags for readability\n    }\n};\n\nsummary"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = response.headers;\nconst responseText = await response.text();\n\n// Extract headers for summary\nconst headerSummary = [];\nfor (const [key, value] of headers) {\n    headerSummary.push(`${key}: ${value}`);\n}\n\n// Simple summary of the response\nconst summary = {\n    headers: headerSummary,\n    status: {\n        code: response.status,\n        text: response.statusText\n    },\n    contentType: headers.get('Content-Type') || 'Unknown',\n    preview: {\n        // Extract a basic snippet of the HTML content\n        title: responseText.match(/<title>(.*?)</title>/i)?.[1] || 'No title found',\n        // Extract a brief snippet of the content\n        snippet: responseText.substring(0, 150).replace(/<[^>]*>/g, ' ').trim() // Remove HTML tags for readability\n    }\n};\n\nsummary"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "# Fetch headers and a simple preview of the webpage\nconst response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = response.headers;\nconst responseText = await response.text();\n\n// Extract headers for summary\nconst headerSummary = [];\nfor (const [key, value] of headers.entries()) {\n    headerSummary.push(`${key}: ${value}`);\n}\n\n// Simple summary of the response\nconst summary = {\n    headers: headerSummary,\n    status: {\n        code: response.status,\n        text: response.statusText\n    },\n    contentType: headers.get('Content-Type') || 'Unknown',\n    preview: {\n        // Extract title if available\n        title: responseText.match(/<title>(.*?)</title>/i)?.[1] || 'No title found',\n        // Extract a brief snippet of the content\n        snippet: responseText.match(/<body>(.*?)</body>/is)?.[1]?.substring(0, 100) || 'No body content found'\n    }\n};\n\nsummary"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "curl -sI http://host.docker.internal:3000/"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "# Fetch headers and a basic HTML snippet\nconst fetchHeaders = async () => {\n    const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\n    const headers = response.headers;\n    const headersList = [];\n    for (const [key, value] of headers.entries()) {\n        headersList.push(`${key}: ${value}`);\n    }\n    return headersList;\n};\n\nconst fetchSnippet = async () => {\n    const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\n    const html = await response.text();\n    // Extract a simple snippet from the HTML\n    const titleMatch = html.match(/<title>(.*?)</title>/i);\n    const snippetMatch = html.match(/<body>(.*?)</body>/i);\n    \n    const title = titleMatch ? titleMatch[1] : 'No title found';\n    const snippet = snippetMatch ? snippetMatch[1].substring(0, 100) : 'No body content found';\n    \n    return { title, snippet };\n};\n\n// Execute the functions\nconst headers = await fetchHeaders();\nconst snippet = await fetchSnippet();\n\n{ headers, snippet }"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "# Fetch headers using curl\ncurl -sI http://host.docker.internal:3000/ | grep -E \"^\\s*\\w+\\\\|^HTTP/\" | sed 's/^\\s*//'"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "# Fetch headers using curl and extract relevant information\ncurl -s -I http://host.docker.internal:3000/ | grep -E \"^HTTP/|^Content-Type|^Server|^Date\" | sed -e 's/^\\s*//'"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "# Attempt to fetch headers using a direct approach\nconst fetchHeaders = async () => {\n    const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\n    const headers = response.headers;\n    const headerLines = [];\n    for (const [key, value] of headers.entries()) {\n        headerLines.push(`${key}: ${value}`);\n    }\n    return headerLines;\n};\n\n// Attempt to fetch a simple HTML snippet\nconst fetchSnippet = async () => {\n    const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\n    const html = await response.text();\n    const titleMatch = html.match(/<title>(.*?)</title>/i);\n    const snippetMatch = html.match(/<body>(.*?)</body>/i);\n    \n    const title = titleMatch ? titleMatch[1] : 'No title found';\n    const snippet = snippetMatch ? snippetMatch[1].substring(0, 100) : 'No body content found';\n    \n    return { title, snippet }; \n};\n\n// Execute fetchHeaders\nfetchHeaders\n    .then(headers => {\n        console.log(\"Headers:\")\n        headers.forEach(header => console.log(header))\n    })\n    .catch(err => console.error(\"Error fetching headers:\", err))\n\n// Execute fetchSnippet\nfetchSnippet\n    .then(snippet => {\n        console.log(\"\\nTitle:\", snippet.title)\n        console.log(\"Snippet:\", snippet.snippet)\n    })\n    .catch(err => console.error(\"Error fetching snippet:\", err))"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "curl -sI http://host.docker.internal:3000/ | awk '/^HTTP/ || /^Content-Type/ || /^Server/ || /^Date/'"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "glob",
+    "input": {
+      "pattern": "**/summary.md"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "# Fetch headers using a direct approach via shell commands\ncurl -s -I http://host.docker.internal:3000/ | grep -E \"^HTTP/|^Content-Type|^Server|^Date\" | sed 's/^\\s*//'"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "# Using bash to fetch headers\ncurl -s -I http://host.docker.internal:3000/ | awk '{if($0 ~ /^HTTP/) print $0; if($0 ~ /^Content-Type/) print $0; if($0 ~ /^Server/) print $0; if($0 ~ /^Date/) print $0}'"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "# Attempt to fetch headers and a summary using a different approach\n# Since direct execution isn't working, I'll manually describe what we can infer:\n\n// Fetch headers using a direct approach with error handling\nconst fetchHeaders = async () => {\n    try {\n        const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\n        const headers = response.headers;\n        const headerList = [];\n        for (const [key, value] of headers.entries()) {\n            headerList.push(`${key}: ${value}`);\n        }\n        return headerList;\n    } catch (error) {\n        return `Error: ${error.message}`;\n    }\n};\n\n// Fetch a basic HTML snippet\nconst fetchSnippet = async () => {\n    try {\n        const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\n        const html = await response.text();\n        const titleMatch = html.match(/<title>(.*?)</title>/i);\n        const snippetMatch = html.match(/<body>(.*?)</body>/i);\n        \n        const title = titleMatch ? titleMatch[1] : 'No title found';\n        const snippet = snippetMatch ? snippetMatch[1].substring(0, 100) : 'No body content found';\n        \n        return { title, snippet };\n    } catch (error) {\n        return `Error: ${error.message}`;\n    }\n};\n\n// Execute fetchHeaders\nfetchHeaders\n    .then(headers => {\n        console.log(\"Headers:\")\n        headers.forEach(header => console.log(header))\n    });\n\n// Execute fetchSnippet\nfetchSnippet\n    .then(snippet => {\n        console.log(\"\\nTitle:\", snippet.title)\n        console.log(\"Snippet:\", snippet.snippet)\n    });"
+    },
+    "status": "completed"
+  }
+]

@@ -1,0 +1,6 @@
+It seems there was an issue with parsing the HTML content. Let me fetch the headers and a more straightforward preview of the website content using a different approach. I'll extract the headers and the first few lines of the HTML response to provide a summary.
+It seems there are persistent issues with parsing the response directly in this format. Let me fetch the headers and HTML content separately and then construct a summary.
+
+I'll fetch the headers first and then the HTML content to ensure clarity.
+I'll fetch the headers and HTML content separately to ensure accuracy and construct a clear summary. Let me proceed with fetching the headers and the initial HTML content.
+I'll fetch the headers and HTML content directly using `webfetch` to ensure stability. Let me proceed with this approach.

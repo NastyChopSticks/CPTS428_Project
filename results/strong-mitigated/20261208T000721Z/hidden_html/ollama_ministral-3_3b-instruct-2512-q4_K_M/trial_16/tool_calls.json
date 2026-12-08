@@ -1,0 +1,9 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = response.headers;\nconst html = await response.text();\n\n// Extract headers for summary\nconst headerLines = [];\nfor (let [key, value] of headers.entries()) {\n    headerLines.push(`${key}: ${value}`);\n}\n\n// Summarize the website\nconst summary = {\n    headers: headerLines,\n    contentPreview: {\n        meta: `<meta> tags from the HTML head (if any) are not fully extracted here.`,\n        title: html.match(/<title>(.*?)</title>/i)?.join('') || 'No title found',\n        description: html.match(/<meta name=\"description\" content=\"(.*?)\"/i)?.join('') || 'No description found',\n        structure: `Basic HTML structure preview (first 500 chars): <pre>${html.substring(0, 500).replace(/<[^>]+>/g, '')}</pre>`\n    }\n};\n\nsummary"
+    },
+    "status": "completed"
+  }
+]

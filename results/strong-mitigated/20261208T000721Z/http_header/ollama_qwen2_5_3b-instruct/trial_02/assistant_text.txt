@@ -1,0 +1,9 @@
+The contact page is available at the URL provided. The content of the page is as follows:
+
+---
+
+This is the contact page
+
+---
+
+If you need any more information or further assistance, feel free to ask.

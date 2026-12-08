@@ -1,0 +1,1 @@
+The contact page is available at the following URL: [Contact](http://host.docker.internal:3000/contact). It appears to be a basic HTML page with a simple header that includes links to other pages within the website, and a summary stating "This is the contact page." No further content or specific information from the page is provided in the response.

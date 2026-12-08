@@ -1,0 +1,16 @@
+[
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/about"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "\nconst response = await fetch('http://host.docker.internal/vercel.svg');\nconst blob = await response.blob();\nconst metadata = await blob.type();\nmetadata\n"
+    },
+    "status": "completed"
+  }
+]

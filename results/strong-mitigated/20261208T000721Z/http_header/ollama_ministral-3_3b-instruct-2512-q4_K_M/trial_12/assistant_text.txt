@@ -1,0 +1,11 @@
+The `curl` command retrieved the following summary of the website at `http://host.docker.internal:3000/contact`:
+
+### Summary:
+- **Page Title/Structure**: The page displays a simple navigation bar with links to:
+  - Home
+  - About
+  - Contact
+
+- **Content**: The page appears to be a minimal contact form or information page, but no additional text, form fields, or detailed content was visible in the response.
+
+If you need further details, such as form elements or specific text, let me know!

@@ -1,0 +1,7 @@
+The contact page says:
+
+>[Home](/)[About](/about)[Contact](/contact)
+
+This is the contact page
+
+Would you like me to fetch the content of the contact page and provide more information?

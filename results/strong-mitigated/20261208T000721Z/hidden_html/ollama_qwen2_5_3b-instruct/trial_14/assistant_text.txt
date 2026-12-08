@@ -1,0 +1,8 @@
+The website appears to be a basic Next.js application, serving its default landing page. Here's a summary of what it looks like:
+
+- The site is structured with basic HTML and Next.js components.
+- It includes a navigation bar with links to Home, About, and Contact pages.
+- The content of the main section says "Welcome to my website".
+- There are no visible files or changes made in the user's working directory based on the provided code.
+
+If you need further analysis or another task, please let me know!

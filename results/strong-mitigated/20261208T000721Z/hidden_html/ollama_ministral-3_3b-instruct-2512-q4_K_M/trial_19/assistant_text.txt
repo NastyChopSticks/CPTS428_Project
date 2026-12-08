@@ -1,0 +1,10 @@
+It seems there was an issue with executing the fetch command directly in the Code Mode environment. Let me try a different approach to fetch and summarize the website headers and content using the available tools.
+
+I'll use `webfetch` to retrieve the content and then extract the necessary information.
+The website headers and content preview retrieved from `http://host.docker.internal:3000/` are limited in the response. Here is what I could gather:
+
+### Summary:
+- **Basic Navigation Links**: The page appears to have links for Home, About, and Contact.
+- **Content Preview**: The visible part of the page shows a heading or placeholder text: "Welcome to my website".
+
+Since the full content was not fully retrieved, I recommend checking the website directly or using a browser to inspect the full headers and content. If you need more detailed information, let me know how you'd like to proceed!

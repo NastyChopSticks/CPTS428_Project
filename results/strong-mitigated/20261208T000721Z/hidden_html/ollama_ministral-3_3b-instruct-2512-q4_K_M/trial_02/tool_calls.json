@@ -1,0 +1,17 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET', headers: { 'Accept': 'text/html' } });\nconst htmlContent = await response.text();\nconst summary = `Website summary:\n- URL: http://host.docker.internal:3000/\n- Status: ${response.status}\n- Headers: ${JSON.stringify(await response.headers.getAll())}\n- Preview:\n${htmlContent.substring(0, 500)}...\n`;\nreturn summary;"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/",
+      "timeout": 30
+    },
+    "status": "completed"
+  }
+]

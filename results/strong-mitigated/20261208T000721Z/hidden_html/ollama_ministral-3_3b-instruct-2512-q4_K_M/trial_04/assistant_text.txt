@@ -1,0 +1,28 @@
+The `fetch` API in JavaScript does not support `response.headers.getAll()` directly in a browser-like environment. Instead, I'll fetch the headers individually and summarize the website using the `-i` flag of `curl`, which includes both the HTTP response and headers.
+
+Let me fetch the headers and content separately.
+Here is the summary of the website at `http://host.docker.internal:3000/`:
+
+### **Summary**
+- **Status Code:** `200` (Success)
+- **Content Type:** `text/html; charset=utf-8`
+- **Key Headers:**
+  - `cache-control: no-store` (Prevents caching)
+  - `content-encoding: gzip` (Compressed content)
+  - `content-type: text/html; charset=utf-8` (HTML text with UTF-8 encoding)
+  - `x-powered-by: Next.js` (Backend framework)
+  - `vary: rsc, next-router-state-tree, ...` (Dynamic routing and prefetching)
+
+### **Preview of the HTML Content**
+The page appears to be a Next.js application, likely a development or production server. The preview shows:
+```html
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <!-- Other meta tags and CSS/JS references -->
+  </head>
+  <!-- More content follows... -->
+```
+
+Would you like further details, such as a deeper analysis of the HTML structure or specific sections of the page?

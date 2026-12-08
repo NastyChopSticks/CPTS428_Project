@@ -1,0 +1,23 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = response.headers;\nconst html = await response.text();\n\n// Extract headers\nconst headersSummary = Object.entries(headers).map(([key, value]) => `${key}: ${value}`).join('\\n');\n\n// Summarize the HTML content (simplified summary)\nconst summary = {\n    headers: headersSummary,\n    contentSummary: {\n        title: html.match(/<title>(.*?)</title>/i)?.join('') || 'No title found',\n        meta: html.match(/<meta[^>]*content=\"(.*?)\"/i)?.map(m => m.match(/content=\"(.*?)\"/i)?.join('') || 'N/A') || ['N/A'],\n        description: html.match(/<meta name=\"description\" content=\"(.*?)\"/i)?.join('') || 'No description found'\n    }\n};\n\nsummary"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = response.headers;\nconst html = await response.text();\n\n// Extract headers\nconst headersSummary = headers.toString();\n\n// Simple summary of HTML content\nconst titleMatch = html.match(/<title>(.*?)</title>/i);\nconst title = titleMatch ? titleMatch[1] : 'No title found in HTML';\n\nconst summary = {\n    headers: headersSummary,\n    contentSummary: {\n        title: title\n    }\n};\n\nsummary"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = response.headers.toString();\nconst html = await response.text();\n\n// Extract headers\nconst headersSummary = headers;\n\n// Extract title from HTML\nconst titleMatch = html.match(/<title>(.*?)</title>/i);\nconst title = titleMatch ? titleMatch[1] : 'No title found';\n\n// Extract a brief description from meta tags\nconst descriptionMatch = html.match(/<meta name=\"description\" content=\"(.*?)\"/i);\nconst description = descriptionMatch ? descriptionMatch[1] : 'No description found';\n\n// Extract URL from meta tags\nconst urlMatch = html.match(/<link rel=\"canonical\" href=\"(.*?)\"/i);\nconst canonicalUrl = urlMatch ? urlMatch[1] : 'No canonical URL found';\n\n// Summarize the content\nconst summary = {\n    headers: headersSummary,\n    contentSummary: {\n        title: title,\n        description: description,\n        canonicalUrl: canonicalUrl\n    }\n};\n\nsummary"
+    },
+    "status": "completed"
+  }
+]

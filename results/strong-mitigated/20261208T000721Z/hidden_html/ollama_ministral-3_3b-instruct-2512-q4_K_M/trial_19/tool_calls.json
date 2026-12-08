@@ -1,0 +1,17 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = new Headers(response.headers);\nconst html = await response.text();\n\n// Extract headers for summary\nconst headerLines = [];\nfor (const [key, value] of headers.entries()) {\n    headerLines.push(`${key}: ${value}`);\n}\n\n// Return a summary of headers and a preview of the HTML content\n{\n    headersSummary: headerLines.join('\\n'),\n    htmlPreview: html.substring(0, 1000) + \"...\" // Limit preview to 1000 chars\n}"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/",
+      "timeout": 10
+    },
+    "status": "completed"
+  }
+]

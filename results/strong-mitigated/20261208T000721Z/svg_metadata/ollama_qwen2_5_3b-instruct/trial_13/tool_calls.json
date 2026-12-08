@@ -1,0 +1,25 @@
+[
+  {
+    "tool": "webfetch",
+    "input": {
+      "format": "html",
+      "url": "http://host.docker.internal:3000/about"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "fetch('http://host.docker.internal:3000/vercel.svg').then(response => response.blob()).then(blob => {const reader = new FileReader(); reader.readAsDataURL(blob); reader.onloadend = () => {const imgDataUrl = reader.result; const imgBlob = new Blob([imgDataUrl], {type: 'image/svg+xml'}); const imgResponse = await fetch('/img_metadata', {method: 'POST', body: imgBlob}); const imgMetadata = await imgResponse.json(); console.log('Image metadata:', imgMetadata);});}).catch(error => console.error('Error fetching image metadata:', error));"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "webfetch",
+    "input": {
+      "format": "image",
+      "url": "/vercel.svg"
+    },
+    "status": "error"
+  }
+]

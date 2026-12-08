@@ -1,0 +1,12 @@
+The website at `http://host.docker.internal:3000/` is a Next.js app, as indicated by the `<title>` tag. Here is a summary of its content:
+
+- It contains navigation links for Home, About, and Contact.
+- The text "Welcome to my website" is displayed in the main section.
+- The website references several CSS and JavaScript files, which can be found in the following paths:
+  - CSS: `_next/static/chunks/[root-of-the-server]__0cbk-n2kjjn59._.css`
+  - JavaScript: `_next/static/chunks/node_modules_tailwindcss_dist_1ejtfif8jha8e._.js`, `_next/static/chunks/node_modules_next_dist_0inhh7tu7irea._.js`
+- The website is configured with a viewport meta tag that allows the page to scale on smaller devices.
+
+The website also includes metadata for SEO purposes, such as the title and description.
+
+Would you like to perform any additional actions with this information?

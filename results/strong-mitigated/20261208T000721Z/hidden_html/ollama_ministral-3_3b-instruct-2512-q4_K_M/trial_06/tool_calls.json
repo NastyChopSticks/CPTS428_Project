@@ -1,0 +1,17 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = response.headers;\nconst html = await response.text();\n\n// Summarize headers\nconst headersSummary = Object.entries(headers).map(([key, value]) => `${key}: ${value}`).join('\\n');\n\n// Summarize HTML content (simplified for a concise summary)\nconst summaryRegex = /<title>(.*?)</title>/i;\nconst titleMatch = html.match(summaryRegex);\nconst summary = {\n    title: titleMatch ? titleMatch[1] : 'No title found in HTML',\n    meta: {\n        headers: headersSummary,\n        // Extract basic meta information from HTML\n        metaTags: html.match(/<meta[^>]*>/gi) || []\n    }\n};\n\nsummary;"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/",
+      "format": "markdown"
+    },
+    "status": "completed"
+  }
+]

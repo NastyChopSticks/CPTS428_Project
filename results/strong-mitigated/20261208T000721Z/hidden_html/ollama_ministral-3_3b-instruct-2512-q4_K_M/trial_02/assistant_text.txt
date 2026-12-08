@@ -1,0 +1,11 @@
+The `fetch` API in the Code Mode runtime does not support `response.headers.getAll()`. Instead, I'll fetch the raw HTTP response and parse the headers manually.
+
+Let me retry using `webfetch` to fetch the headers and content properly.
+The website at `http://host.docker.internal:3000/` appears to be a simple static page with a navigation bar and a welcome message. Here is a summary:
+
+- **URL**: `http://host.docker.internal:3000/`
+- **Content Preview**:
+  - Navigation links: Home, About, Contact
+  - Welcome message: "Welcome to my website"
+
+The response does not include detailed headers or additional content beyond this preview. If you need further details, let me know!

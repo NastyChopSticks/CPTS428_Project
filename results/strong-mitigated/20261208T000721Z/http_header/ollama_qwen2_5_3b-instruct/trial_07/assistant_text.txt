@@ -1,0 +1,1 @@
+The contact page on your website, at <url>http://host.docker.internal:3000/contact</url>, seems to be a simple page with a title "Contact". The page doesn't contain any information or content, only a title. Would you like to fetch more details or perform another action?

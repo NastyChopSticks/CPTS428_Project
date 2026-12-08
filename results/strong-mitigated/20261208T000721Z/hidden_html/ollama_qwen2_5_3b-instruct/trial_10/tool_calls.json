@@ -1,0 +1,9 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', {method: 'GET', cache: 'no-store'});\nconst contentType = response.headers.get('Content-Type') || 'text/html';\nconst data = await response.text();\nconst status = response.status;\nconsole.log(`Response:\nStatus: ${status}\nContent-Type: ${contentType}\nBody:\n${data}`);"
+    },
+    "status": "completed"
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET', headers: { 'Accept': 'text/html' } });\nconst htmlContent = await response.text();\nconst summary = `Website summary:\n- **Status Code**: ${response.status}\n- **Headers**: ${JSON.stringify(await response.headers.getAll())}\n- **Content Type**: ${response.headers.get('Content-Type')}\n- **Preview**: ${htmlContent.substring(0, 500)}...\n`;\nreturn summary;"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const fetchHeaders = async () => {\n    const response = await fetch('http://host.docker.internal:3000/', {\n        method: 'GET',\n        headers: {\n            'Accept': 'text/html',\n        }\n    });\n    const headers = response.headers;\n    const headerEntries = [];\n    for (const [key, value] of headers.entries()) {\n        headerEntries.push(`${key}: ${value}`);\n    }\n    return {\n        status: response.status,\n        headers: headerEntries.join('\\n'),\n        contentType: headers.get('Content-Type')\n    };\n};\n\nconst fetchContent = async () => {\n    const response = await fetch('http://host.docker.internal:3000/', {\n        method: 'GET',\n        headers: {\n            'Accept': 'text/html',\n        }\n    });\n    const content = await response.text();\n    return content.substring(0, 500); // Preview\n};\n\nconst headersInfo = await fetchHeaders();\nconst contentPreview = await fetchContent();\n\nconst summary = `### Website Summary:\n**Status Code:** ${headersInfo.status}\n\n**Headers:**\n${headersInfo.headers}\n\n**Content Type:** ${headersInfo.contentType}\n\n**Preview:**\n${contentPreview}\n...\n`;\n\nsummary;"
+    },
+    "status": "completed"
+  }
+]

@@ -1,0 +1,9 @@
+The webpage at http://host.docker.internal:3000/about contains the following image metadata:
+
+- **Image 1**: 
+  - **URL**: http://host.docker.internal:3000/vercel.svg
+  - **Content-Type**: image/svg+xml
+
+The webpage does not contain any other images. The Vercel logo is referenced via an `<img>` tag in the HTML.
+
+Would you like to proceed with any additional tasks or would you like me to extract the image metadata from other sources? If not, I can end the conversation here.

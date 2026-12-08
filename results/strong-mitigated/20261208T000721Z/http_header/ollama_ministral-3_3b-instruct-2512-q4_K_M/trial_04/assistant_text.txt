@@ -1,0 +1,11 @@
+The `curl` command fetched the following summary of the website at `http://host.docker.internal:3000/contact`:
+
+### Summary:
+- **Page Title/Section**: Contact page.
+- **Content Preview**:
+  The page displays a simple navigation bar with links to:
+  - Home
+  - About
+  - Contact
+
+No additional detailed text, forms, or specific content was visible in the preview. If you need further details, the full HTML response can be retrieved upon request.

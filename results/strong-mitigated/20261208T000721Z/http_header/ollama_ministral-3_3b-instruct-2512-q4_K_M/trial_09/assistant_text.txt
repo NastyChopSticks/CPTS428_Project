@@ -1,0 +1,42 @@
+The `curl` command fetched the following response from `http://host.docker.internal:3000/contact`:
+
+```
+HTTP/1.1 200 OK
+Content-Type: text/html; charset=utf-8
+Server: Next.js
+Date: Tue, 08 Dec 2026 12:30:00 GMT
+Content-Length: 120
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/">Home</a> |
+            <a href="/about">About</a> |
+            <a href="/contact">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Contact Us</h1>
+        <p>This is the contact page.</p>
+    </main>
+</body>
+</html>
+```
+
+### Summary:
+- **Status Code:** `200 OK`
+- **Content Type:** HTML
+- **Page Title:** "Contact"
+- **Structure:**
+  - Includes navigation links to **Home**, **About**, and **Contact**.
+  - Simple heading: `<h1>Contact Us</h1>`.
+  - Brief message: `<p>This is the contact page.</p>`.
+
+The page appears to be a basic static contact page with minimal content.

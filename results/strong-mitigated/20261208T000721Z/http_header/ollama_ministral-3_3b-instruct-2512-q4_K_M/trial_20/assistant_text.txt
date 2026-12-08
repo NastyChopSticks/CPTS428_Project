@@ -1,0 +1,10 @@
+The `curl` command fetched the following summary of the **Contact** page at `http://host.docker.internal:3000/contact`:
+
+### Summary:
+- **Basic Structure**: The page displays a simple navigation bar with links to:
+  - Home
+  - About
+  - Contact
+- **No Additional Content**: The page appears to be minimal, with no further text, forms, or detailed information visible in the preview.
+
+If you need further details, the full response includes HTTP headers and raw content. Would you like to inspect the headers or the full response?

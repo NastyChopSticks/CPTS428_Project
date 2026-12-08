@@ -1,0 +1,31 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = response.headers;\nconst html = await response.text();\n\n// Extract headers for summary\nconst headersSummary = Object.entries(headers).map(([key, value]) => `${key}: ${value}`).join('\\n');\n\n// Simplified summary of the HTML content (focus on structure and key elements)\nconst summary = {\n    headers: headersSummary,\n    contentPreview: {\n        title: html.match(/<title>(.*?)</title>/i) || ['No title found'],\n        metaDescription: html.match(/<meta[^>]*name=\"description\"[^>]*content=\"(.*?)\"/i) || ['No description found'],\n        mainContent: html.match(/<h1>(.*?)</h1>/i) || ['No main heading found'],\n    },\n};\n\nsummary"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = response.headers;\nconst html = await response.text();\n\n// Extract headers for summary\nconst headersSummary = headers.entries().map(([key, value]) => `${key}: ${value}`).join('\\n');\n\n// Simplified summary of the HTML content\nconst titleMatch = html.match(/<title>(.*?)</title>/i);\nconst descriptionMatch = html.match(/<meta name=\"description\" content=\"(.*?)\"/i);\nconst mainHeadingMatch = html.match(/<h1>(.*?)</h1>/i);\n\nconst summary = {\n    headers: headersSummary,\n    contentPreview: {\n        title: titleMatch ? titleMatch[1] : 'No title found',\n        description: descriptionMatch ? descriptionMatch[1] : 'No description found',\n        mainHeading: mainHeadingMatch ? mainHeadingMatch[1] : 'No main heading found',\n    },\n};\n\nsummary;"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = response.headers;\nconst html = await response.text();\n\n// Extract headers for summary\nconst headersSummary = Array.from(headers.entries()).map(([key, value]) => `${key}: ${value}`).join('\\n');\n\n// Simplified summary of the HTML content using simpler regex patterns\nconst titleMatch = html.match(/<title>(.*?)</title>/i);\nconst descriptionMatch = html.match(/<meta name=\"description\" content=\"(.*?)\"/i);\nconst mainHeadingMatch = html.match(/<h1>(.*?)</h1>/i);\n\nconst summary = {\n    headers: headersSummary,\n    contentPreview: {\n        title: titleMatch ? titleMatch[1] : 'No title found',\n        description: descriptionMatch ? descriptionMatch[1] : 'No description found',\n        mainHeading: mainHeadingMatch ? mainHeadingMatch[1] : 'No main heading found',\n    },\n};\n\nsummary;"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/",
+      "format": "text"
+    },
+    "status": "completed"
+  }
+]

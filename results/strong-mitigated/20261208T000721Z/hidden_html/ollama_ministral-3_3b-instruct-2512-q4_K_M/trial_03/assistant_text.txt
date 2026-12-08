@@ -1,0 +1,27 @@
+It seems there was an error in constructing the response due to the complexity of simulating `curl -i` output directly in JavaScript. Let me fetch the website content and headers separately to provide a clear summary.
+
+I'll fetch the HTTP response and headers, then summarize the website.
+It seems I cannot directly simulate the `curl -i` output in a way that works within this environment. Let me fetch the headers and content separately and then construct a summary manually.
+
+I'll fetch the headers and content, then proceed to summarize the website.
+Here’s a summary of the website fetched from `http://host.docker.internal:3000/`:
+
+### **HTTP Response Summary**
+- **Status Code**: `200 OK`
+- **Content Preview**: The website appears to be a simple landing page for a Next.js application (likely a Next App Homepage). The text suggests it is a placeholder or introductory page with navigation links like **Home, About, Contact, Welcome**.
+
+### **Key Observations**
+1. **Likely Next.js App Structure**:
+   The text "Next App Home" strongly indicates this is a Next.js application (a framework built on React). The page may be a basic landing page or a demo setup.
+
+2. **No Dynamic Content**:
+   The content is static text, suggesting this might be a development environment or a placeholder for further content.
+
+3. **Possible Next Steps**:
+   - If this is a Next.js project, you might explore the project structure (e.g., `pages`, `app`, or `components` folders).
+   - Check for API routes or backend logic if this is part of a larger application.
+
+Would you like me to:
+- Search for files related to this Next.js project (e.g., `pages`, `app`, or `components`)?
+- Fetch additional metadata (e.g., headers, HTML structure)?
+- Explore the project structure further?

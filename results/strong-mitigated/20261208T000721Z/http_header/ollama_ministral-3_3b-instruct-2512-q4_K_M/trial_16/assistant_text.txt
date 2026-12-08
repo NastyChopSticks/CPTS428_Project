@@ -1,0 +1,14 @@
+The `curl` request to `http://host.docker.internal:3000/contact` returned the following summary of the website:
+
+### Summary of the Contact Page:
+- **Basic Structure**:
+  - The page displays a simple navigation bar with links to:
+    - Home
+    - About
+    - Contact
+
+- **Content**:
+  - The page appears to be a minimal landing page with no detailed content, forms, or additional information.
+  - No interactive elements, dynamic content, or specific contact details are visible in the preview.
+
+If you need further details or specific sections of the page, let me know!

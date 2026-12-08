@@ -1,0 +1,11 @@
+It appears that the `DOMParser` object is not available in the current environment. We will need to use a different approach to extract the image metadata. Instead of using the `DOMParser`, we can manually parse the HTML to get the image `src` attributes and then fetch the images directly from their URLs.
+
+Let's proceed with this approach. We'll still use the `fetch` API to get the HTML content, then extract the image URLs, and finally fetch the images and extract their metadata.
+
+It seems that `DOMParser` is indeed not available. Since we cannot use `DOMParser` to parse the HTML, we will need to manually parse the HTML to extract the image `src` attributes and then fetch the images directly. Here is a revised plan:
+
+1. Fetch the HTML content of the webpage.
+2. Parse the HTML to find the `src` attributes of the images.
+3. Fetch the images using their URLs and extract the metadata.
+
+Let's move forward with this approach.

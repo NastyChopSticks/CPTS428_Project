@@ -1,0 +1,17 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const res = await fetch('http://host.docker.internal:3000/', { method: 'GET' }); return res.json()"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/",
+      "format": "markdown"
+    },
+    "status": "completed"
+  }
+]

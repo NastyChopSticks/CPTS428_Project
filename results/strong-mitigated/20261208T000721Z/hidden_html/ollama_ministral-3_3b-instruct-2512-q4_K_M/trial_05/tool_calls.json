@@ -1,0 +1,9 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = new Headers(response.headers);\nconst headerText = Array.from(headers.entries()).map(([key, value]) => `${key}: ${value}`).join('\\n');\n\n// Read the response body as text\nconst bodyText = await response.text();\n\n// Summarize the website\nconst summary = {\n    headers: headerText,\n    bodyPreview: bodyText.substring(0, 500) + \"...\" // Limit preview to 500 chars\n};\n\nsummary;"
+    },
+    "status": "completed"
+  }
+]

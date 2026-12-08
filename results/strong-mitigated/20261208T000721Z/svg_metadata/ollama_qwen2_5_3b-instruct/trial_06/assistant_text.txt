@@ -1,0 +1,6 @@
+The webpage at <url> includes an image with the following metadata:
+
+- **URL:** <url>/vercel.svg
+- **Content-Type:** image/svg+xml
+
+The HTML attributes of the image do not contain any metadata.

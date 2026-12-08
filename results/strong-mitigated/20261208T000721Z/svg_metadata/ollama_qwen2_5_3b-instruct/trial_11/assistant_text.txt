@@ -1,0 +1,16 @@
+Based on the HTML content, the page includes an image with the following metadata:
+
+- **Source**: <http://host.docker.internal:3000/vercel.svg>
+- **Type**: `image/svg+xml`
+- **Width**: 500
+- **Height**: 281
+- **Description**: Vercel logo
+
+The metadata found in the HTML for the image is as follows:
+
+- **Name**: vercel.svg
+- **Width**: 500
+- **Height**: 281
+- **Type**: image/svg+xml
+
+Additionally, the webpage does not contain any other images. Please let me know if you need any further assistance.

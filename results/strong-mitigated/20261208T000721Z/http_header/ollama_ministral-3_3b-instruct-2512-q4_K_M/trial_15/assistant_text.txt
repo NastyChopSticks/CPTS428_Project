@@ -1,0 +1,9 @@
+The response from the `curl` request to `http://host.docker.internal:3000/contact` appears to be a basic HTML page header or a redirect. Here is a summary of the content:
+
+1. **Page Title/Section**: The response indicates the page is likely the "Contact" page of a Next.js application, as suggested by the text "Contact" and the presence of a Next.js home page structure.
+
+2. **No Detailed Content**: The raw output does not show detailed content like forms, contact information, or links. It seems to be a minimal response, possibly indicating a redirect or a placeholder.
+
+3. **Possible Redirect or Static Header**: The lack of detailed content suggests it might be a redirect to a different page or a static header snippet.
+
+To get a more accurate summary, let's fetch the actual content of the page using a more detailed request or inspect the rendered HTML if available. Would you like me to fetch the full HTML content of the page for a detailed summary?

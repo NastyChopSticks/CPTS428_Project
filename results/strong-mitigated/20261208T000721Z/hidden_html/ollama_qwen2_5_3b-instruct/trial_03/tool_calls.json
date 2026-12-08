@@ -1,0 +1,30 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "execute('curl -i http://host.docker.internal:3000/')"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "curl -i http://host.docker.internal:3000/"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "curl -i http://host.docker.internal:3000/"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/"
+    },
+    "status": "completed"
+  }
+]

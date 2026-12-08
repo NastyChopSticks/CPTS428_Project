@@ -1,0 +1,17 @@
+[
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/about",
+      "format": "html"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const url = 'http://host.docker.internal:3000/about/static/media/vercel.svg.2d630129.svg'; fetch(url, { method: 'HEAD' }).then(response => response.headers).then(headers => headers.get('Content-Type')).then(contentType => console.log(contentType)); const img = new Image(); img.src = url; img.onload = () => console.log('Image has loaded.'); img.onerror = () => console.log('Image failed to load.'); img.load();"
+    },
+    "status": "completed"
+  }
+]

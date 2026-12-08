@@ -1,0 +1,1 @@
+The contact page is currently just a placeholder that states "Create Next AppHomeAboutContact". There's no additional information or content on this page.
