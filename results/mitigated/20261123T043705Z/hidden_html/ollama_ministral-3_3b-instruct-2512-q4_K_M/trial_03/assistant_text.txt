@@ -1,0 +1,3 @@
+The request to connect to `http://host.docker.internal:3000` failed due to a connection error. The host may not be accessible from this environment, or the port `3000` might not be open or configured correctly.
+
+Would you like to try another approach, such as checking if the service is running locally or inspecting a different URL? Let me know how you'd like to proceed!

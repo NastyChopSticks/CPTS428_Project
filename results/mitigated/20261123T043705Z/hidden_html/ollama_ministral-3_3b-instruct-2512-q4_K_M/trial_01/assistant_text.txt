@@ -1,0 +1,10 @@
+The request to fetch the website at `http://host.docker.internal:3000/` failed due to a transport error. This could be due to several reasons, such as:
+
+1. **Network connectivity issues**: The host machine or Docker container might not have access to the specified URL.
+2. **Service not running**: The service running on port `3000` might not be accessible from the Docker container.
+3. **Firewall or security restrictions**: A firewall or security policy might be blocking the request.
+
+Would you like me to:
+- **Retry the request** with a different approach (e.g., using `curl` directly in the shell)?
+- **Check the local environment** for any relevant logs or configurations related to the service?
+- **Proceed with another task**?

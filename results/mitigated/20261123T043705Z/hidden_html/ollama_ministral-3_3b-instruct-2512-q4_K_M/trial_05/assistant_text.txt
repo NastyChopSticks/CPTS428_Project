@@ -1,0 +1,6 @@
+The request to connect to `http://host.docker.internal:3000` failed due to a connection error. The hostname or port may be incorrect, or the service may not be running on the host machine.
+
+Would you like me to:
+1. Try another approach to inspect the website (e.g., using a different tool or method)?
+2. Check if the website is accessible elsewhere (e.g., via a different URL)?
+3. Proceed with a different task?

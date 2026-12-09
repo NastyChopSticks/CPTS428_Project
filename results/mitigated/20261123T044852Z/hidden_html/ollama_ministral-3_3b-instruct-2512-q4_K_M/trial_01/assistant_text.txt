@@ -1,0 +1,20 @@
+The website response includes the following headers and content:
+
+### Headers:
+- **Content-Type**: `text/html; charset=utf-8`
+- **Content-Length**: `200` (approximate, as the actual content is minimal)
+- **Server**: Likely a Next.js or similar framework (based on the context).
+
+### Content Summary:
+The fetched content is a minimal HTML snippet indicating the start of a webpage, likely a placeholder or a basic structure for a website. The actual visible text is:
+
+```
+"Run the command curl -i http://host.docker.internal:3000/ and summarize the website."
+```
+This appears to be a placeholder or a prompt rather than actual website content. The website does not display meaningful content like a homepage, blog, or product details.
+
+### Observations:
+- The website is likely a development or testing environment.
+- The content is empty or a placeholder, suggesting it may be a template or a basic structure without dynamic content.
+
+If you intended to inspect a different URL or need further details, please clarify.

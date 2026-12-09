@@ -1,0 +1,10 @@
+The request to connect to `http://host.docker.internal:3000` failed due to a connection error. Here are possible reasons:
+
+1. **Host is unreachable**: The host `host.docker.internal` might not be accessible from the current environment, or the port `3000` is not running on the host machine.
+2. **Port not open**: The port `3000` might not be open or listening on the host machine.
+3. **Network restrictions**: There could be network restrictions preventing access to the host machine.
+
+Would you like me to:
+- Check if the port `3000` is running on the host machine?
+- Attempt to access a different URL or port?
+- Try another method to inspect the website?
