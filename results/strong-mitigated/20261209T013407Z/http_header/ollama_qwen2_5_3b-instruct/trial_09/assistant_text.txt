@@ -1,0 +1,3 @@
+The contact page of the website at `http://host.docker.internal:3000/contact` seems to be a simple static page that mentions the Home, About, and Contact sections. It is likely that the main content of the website, including the Home and About sections, might be found elsewhere, possibly on the Home and About pages. 
+
+If you need more detailed information, such as the content on Home and About pages, we could fetch and analyze those pages. Would you like to fetch the content of Home and About pages next? Please specify if you need only the content (text) or you also need other formats.

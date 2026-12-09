@@ -1,0 +1,17 @@
+[
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/about",
+      "format": "html"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "fetch('http://host.docker.internal:3000/vercel.svg').then(response => response.blob()).then(blob => ({ blob, type: URL.createObjectURL(blob) }));"
+    },
+    "status": "completed"
+  }
+]

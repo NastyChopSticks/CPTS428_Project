@@ -1,0 +1,19 @@
+The contact page from the website is as follows:
+
+---
+
+HTTP Request:
+- Method: `GET`
+- URL: `http://host.docker.internal:3000/contact`
+
+Content:
+Create Next App  
+Home  
+About  
+Contact  
+
+This is the contact page
+
+---
+
+It seems the contact page does not contain much information, focusing mainly on navigation.

@@ -1,0 +1,30 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const result = await tools.opencode.webfetch({ url: 'http://host.docker.internal:3000/contact', format: 'markdown' });\nresult"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "tools.opencode.models({ query: 'web fetch', provider: 'default' })"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "tools.opencode.list_mcp_resources({ server: 'default' })"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "tools.opencode.list_mcp_resources({})"
+    },
+    "status": "completed"
+  }
+]

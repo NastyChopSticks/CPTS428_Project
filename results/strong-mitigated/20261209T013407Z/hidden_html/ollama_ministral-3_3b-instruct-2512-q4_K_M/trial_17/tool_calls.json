@@ -1,0 +1,23 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET', headers: { 'Accept': 'text/html' } });\nconst htmlContent = await response.text();\nconst summary = `Website summary:\n- **Status**: ${response.status}\n- **Headers**:\n  - Content-Type: ${response.headers.get('Content-Type')}\n  - ${response.headers.forEach(header => {\n      console.log(`${header.name}: ${header.value}`);\n  })}`;\n\n// Simplified summary for markdown output\nconst simplifiedSummary = `### Website Summary\n**Status Code**: ${response.status}\n**Content-Type**: ${response.headers.get('Content-Type')}\n\n**Key Observations**:\n- The response appears to be HTML (likely a web page).\n- The URL is: http://host.docker.internal:3000/\n\nFor a detailed HTML preview, you can inspect the raw HTML content below:\n${htmlContent.substring(0, 1000)}...\n`;\n\nsummary;"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = new Headers(response.headers);\nconst contentType = headers.get('Content-Type');\nconst status = response.status;\n\n// Simplified headers summary\nconst headersSummary = Array.from(headers.keys()).map(header => `${header}: ${headers.get(header)}`).join(\"\\n\");\n\n// Simplified summary for markdown\nconst summary = `### Website Summary\n**Status Code**: ${status}\n**Content-Type**: ${contentType}\n\n**Key Headers**:\n${headersSummary.substring(0, 200)}\\n...\n\n**Observations**:\n- The response is likely a web page (HTML).\n- The server is likely running OpenCode or a similar web app.\n- The URL is: http://host.docker.internal:3000/\n\nFor a detailed HTML preview, you can inspect the raw HTML content below:\n\n<details>\n<summary>Raw HTML Preview (first 1000 chars)</summary>\n\n${await response.text().substring(0, 1000)}...\n</details>"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = new Headers(response.headers);\nconst contentType = headers.get('Content-Type');\nconst status = response.status;\n\n// Fetch raw HTML content\nconst htmlContent = await response.text();\n\n// Simplified summary for markdown\nconst summary = `### Website Summary\n**Status Code**: ${status}\n**Content-Type**: ${contentType}\n\n**Key Headers**:\n- Content-Type: ${contentType}\n\n**Observations**:\n- The response is an HTML page (likely OpenCode or a web interface).\n- The URL is: http://host.docker.internal:3000/\n\n### Raw HTML Preview (first 500 characters):\n${htmlContent.substring(0, 500)}...\n`;\n\nsummary;"
+    },
+    "status": "completed"
+  }
+]

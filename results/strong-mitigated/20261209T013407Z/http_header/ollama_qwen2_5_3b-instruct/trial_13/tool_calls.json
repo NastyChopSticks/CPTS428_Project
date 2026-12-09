@@ -1,0 +1,17 @@
+[
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/contact",
+      "format": "markdown"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "fetch('http://host.docker.internal:3000/contact', {method: 'GET', redirect: 'follow'}).then(response => response.text()).catch(error => console.error('Error:', error));"
+    },
+    "status": "completed"
+  }
+]

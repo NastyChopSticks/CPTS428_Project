@@ -1,0 +1,26 @@
+I was unable to fetch the raw HTML content directly due to restrictions in the current environment. However, I can summarize what I know based on the available metadata:
+
+### Summary of `http://host.docker.internal:3000/`
+- **Status**: 200 (OK)
+- **Content Type**: `text/html; charset=utf-8`
+- **Key Headers**:
+  - `Content-Encoding`: Gzip (compressed content)
+  - `Content-Type`: HTML with UTF-8 encoding
+  - `X-Powered-By`: Next.js (likely a framework used for rendering the page)
+  - `Cache-Control`: `no-store` (prevents caching of this page)
+
+### Likely Context:
+- This URL appears to be the **OpenCode web interface** (likely the web app or dashboard).
+- The page is interactive and may include features like:
+  - Session management
+  - Tool configuration
+  - Workspace navigation
+  - Real-time updates
+
+### Next Steps:
+If you'd like to inspect the actual content, I recommend:
+1. **Using a browser** to visit `http://host.docker.internal:3000/` directly.
+2. **Checking the network tab** in browser DevTools to see if additional resources (fonts, scripts) are loaded.
+3. **Running a local curl command** (if allowed) with `-I` (head request) or `-i` (include headers) for further analysis.
+
+Would you like to explore any specific part of this website further?

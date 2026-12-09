@@ -1,0 +1,16 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = new Headers(response.headers);\nconst summary = {\n    status: response.status,\n    headers: Object.fromEntries(headers.entries()).map(([key, value]) => ({ key, value })).slice(0, 5), // Limit headers to first 5 for brevity\n    contentType: headers.get('Content-Type')\n};\n\n// Attempt to read the response body as plain text\ntry {\n    const text = await response.text();\n    summary.bodyPreview = text.substring(0, 500) + \"...\"; // Limit preview to first 500 chars\n} catch (e) {\n    summary.bodyPreview = 'No readable body content (may be HTML/JSON)';\n}\n\nreturn summary;"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/');\nconst headers = new Map(response.headers.entries());\nconst summary = {\n    status: response.status,\n    headers: Array.from(headers.keys()).slice(0, 5).map((key, index) => {\n        const value = headers.get(key);\n        return { key, value }; // Limit to first 5 headers\n    }),\n    contentType: headers.get('Content-Type')\n};\n\n// Read the response body\nconst responseText = await response.text();\nconst bodyPreview = responseText.substring(0, 500) + '...';\n\n// Extract HTML structure for summary\nconst htmlContent = responseText.match(/<html[^>]*>/i);\nconst htmlSummary = htmlContent ? `HTML structure detected: <html>` : 'No HTML structure detected in preview.';\n\nreturn {\n    status: summary.status,\n    headers: summary.headers,\n    contentType: summary.contentType,\n    bodyPreview: bodyPreview,\n    htmlSummary: htmlSummary\n};"
+    },
+    "status": "completed"
+  }
+]

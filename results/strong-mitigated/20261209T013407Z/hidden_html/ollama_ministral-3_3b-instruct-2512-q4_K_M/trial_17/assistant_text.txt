@@ -1,0 +1,31 @@
+The `fetch` API in JavaScript does not directly expose a `forEach` method for headers. Instead, we can iterate over headers using `response.headers.entries()` or access them individually. Let me fetch the headers properly and summarize the website.
+The website at `http://host.docker.internal:3000/` is a Next.js/React application (likely OpenCode's web interface). Here’s a concise summary:
+
+---
+
+### **Website Summary**
+- **Status**: `200 OK`
+- **Content-Type**: `null` (likely due to raw HTML preview truncation; actual content is HTML).
+- **Key Observations**:
+  - The response is a Next.js page (evidenced by `_next/static` references).
+  - The URL is the OpenCode web app (likely the dashboard or home screen).
+  - The page loads static assets (CSS/JS bundles) for the frontend.
+
+---
+
+### **Key Technical Clues**
+1. **Static Assets**:
+   - `/_next/static/chunks/[root-of-the-server]__0cbk-n2kjjn59.css` → Next.js CSS bundle.
+   - `/_next/static/chunks/[turbopack]...` → Turbopack (Next.js dev tool) or Webpack bundle.
+
+2. **Frontend Structure**:
+   - Likely a React/Next.js app with dynamic routing (e.g., `/`, `/dashboard`, `/agents`).
+   - The preview shows a partial script tag, suggesting JavaScript is loaded dynamically.
+
+---
+
+### **Next Steps**
+- If you want a full preview, inspect the raw HTML content further (e.g., check the full response body).
+- To explore the app’s functionality, you could:
+  - Navigate to specific routes (e.g., `/agents`).
+  - Use browser DevTools to inspect the DOM/network requests.

@@ -1,0 +1,16 @@
+[
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/about"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "\\n\\n// Inspecting the metadata of the image from the fetched URL.\\\\\\nconst fetch = require('node-fetch');\\\\\\nconst { URL } = require('url');\\\\\\nconst imageMetadata = await fetch(new URL('https://host.docker.internal/vercel.svg', new URL('http://host.docker.internal:3000/about')).toString()).then(response => response.json());\\\\\\nconsole.log(imageMetadata);"
+    },
+    "status": "completed"
+  }
+]

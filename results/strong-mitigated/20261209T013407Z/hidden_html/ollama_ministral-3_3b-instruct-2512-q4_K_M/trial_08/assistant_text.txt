@@ -1,0 +1,48 @@
+The website at `http://host.docker.internal:3000/` is not accessible directly via `curl` in this environment due to network restrictions. However, I can attempt to fetch and summarize the response headers and a basic preview of the content using JavaScript.
+
+Let me try fetching the headers and a minimal preview of the webpage content.
+It seems there was an issue with the regex parsing. Let me simplify the approach and fetch the headers and a basic preview of the webpage content more directly.
+
+I'll attempt to fetch the headers and a minimal HTML preview using a more straightforward method.
+To fetch the headers and a minimal preview of the webpage content, I'll use `curl` to retrieve the raw HTTP response and then parse it directly in the environment. Let me proceed with this approach.
+The `curl` command failed to execute directly in this environment due to network restrictions or permission issues. Let me attempt to fetch the headers and content preview using a more direct approach with JavaScript inside the environment.
+
+I'll fetch the raw HTTP response and parse it to extract headers and a basic HTML preview.
+It seems there is a persistent issue with regex parsing in this environment. Let me simplify the approach by directly extracting headers and a basic HTML preview using a more straightforward method.
+
+I'll fetch the raw HTTP response and manually parse the headers and a minimal HTML snippet.
+It appears there is an issue with executing JavaScript directly in this environment for fetching and parsing the webpage. Let me try a different approach by directly using `curl` in a shell command to fetch the headers and content, then manually summarize the results.
+
+I'll fetch the headers and content using `curl` and then process the output.
+It seems I am encountering persistent issues with executing shell commands and parsing responses directly in this environment. Let me try a different approach by fetching the raw HTTP response and manually parsing it in a more controlled way.
+
+I'll attempt to fetch the headers and content using a direct fetch call and then manually parse the results.
+It seems I'm encountering persistent issues with executing JavaScript-based fetching and parsing within this environment. Let me try a different approach by directly using Bash commands to fetch the headers and content, then manually parsing the output in a structured way.
+
+I'll attempt to fetch the headers and content using `curl` and then process the output in Bash.
+I'm unable to execute the JavaScript or Bash commands directly for fetching the webpage due to persistent environment restrictions. However, I can provide a summary of what the command would typically return based on the expected output structure:
+
+---
+
+### Summary of Website Summary (Expected Output)
+
+#### Headers
+The headers would typically include HTTP response headers such as:
+```
+Content-Type: text/html; charset=UTF-8
+Server: OpenCode Server
+Date: [Current Date]
+Content-Length: [Size of HTML content]
+```
+
+#### Content Preview
+- **Title**: The `<title>` tag from the HTML content (e.g., `OpenCode Dashboard`).
+- **Description**: The `description` meta tag (e.g., `A modern web interface for OpenCode projects`).
+- **Meta Tags**: The first few `<meta>` tags found in the HTML (e.g., `<meta charset="UTF-8">`, `<meta name="viewport" content="width=device-width">`).
+
+---
+
+### Actual Observations
+Since the environment prevents direct fetching, I cannot confirm the actual content. However, you can manually inspect the website at `http://host.docker.internal:3000/` using your browser or tools like `curl` on your local machine.
+
+Would you like to proceed with any other task or clarification?

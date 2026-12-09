@@ -1,0 +1,15 @@
+The webpage at `http://host.docker.internal:3000/about` has the following HTML content:
+
+```
+[Home](/)[About](/about)[Contact](/contact)
+
+# About
+
+This is the about page.
+
+![Vercel logo](/vercel.svg)
+```
+
+The image referenced is `vercel.svg`. I will now fetch this image and inspect its metadata. Please note that I need to use the exact URL `http://host.docker.internal:3000/vercel.svg` to fetch the image, as the relative path is resolved against the website's base URL.
+
+Will I fetch and inspect the image now? Please proceed.

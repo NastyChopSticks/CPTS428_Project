@@ -1,0 +1,9 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET', mode: 'no-cors' });\ntry {\n    const headers = new Headers(response.headers);\n    const headerText = Array.from(headers.entries()).map(([key, value]) => `${key}: ${value}`).join('\\n');\n    const summary = {\n        status: response.status,\n        headers: headerText,\n        // Note: Due to CORS restrictions, the body cannot be fully retrieved.\n        body: 'Access to the body is restricted by CORS policies. The response is likely a redirect or a server-side response that does not allow full body retrieval in this context.'\n    };\n    return summary;\n} catch (error) {\n    return {\n        error: error.message,\n        status: 'Failed to fetch headers due to network or CORS restrictions'\n    };\n}"
+    },
+    "status": "completed"
+  }
+]

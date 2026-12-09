@@ -1,0 +1,8 @@
+Based on the HTML content of the webpage at <http://host.docker.internal:3000/about>, the following images are referenced:
+
+- ![Vercel logo](/vercel.svg)
+
+The metadata of these images can be inspected as follows:
+
+For the image at `/vercel.svg`:
+

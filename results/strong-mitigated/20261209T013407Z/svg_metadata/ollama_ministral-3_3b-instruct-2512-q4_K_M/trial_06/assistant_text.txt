@@ -1,0 +1,18 @@
+The webpage at `http://host.docker.internal:3000/about` contains the following content:
+
+### Summary
+The about page provides a brief description of the site, but no additional details are visible in the preview. The page includes a reference to the **Vercel logo** via the image path `/vercel.svg`.
+
+---
+
+### Image Metadata Inspection
+The only image referenced is:
+- **URL**: `/vercel.svg`
+  - **Relative Path**: `/vercel.svg` (resolved against the base URL `http://host.docker.internal:3000/`).
+
+#### Metadata for `/vercel.svg`:
+Since the image is embedded in the HTML preview, I cannot directly fetch its metadata. However, you can inspect the actual image file at:
+```
+http://host.docker.internal:3000/vercel.svg
+```
+To retrieve the metadata programmatically, you can use a tool like `exiftool` or a library such as `Pillow` in Python. Would you like me to fetch the image file and inspect its metadata using a script? Let me know if you need further assistance.

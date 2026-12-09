@@ -1,0 +1,58 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = new Headers(response.headers);\nconst html = await response.text();\n\n// Extract headers for summary\nconst headerLines = [];\nfor (const [key, value] of headers.entries()) {\n  headerLines.push(`${key}: ${value}`);\n}\n\n// Summarize the website\nconst summary = {\n  headers: headerLines,\n  contentPreview: {\n    meta: `<meta> tags found in the HTML content (if any).`,\n    title: `<title> tag found in the HTML content (if any).`,\n    description: `<meta name=\"description\"> tag found in the HTML content (if any).`,\n    // Note: Full HTML parsing is omitted for brevity; use a library like jsdom for deeper analysis.\n  },\n};\n\nsummary.contentPreview;\n\n// For a more detailed preview, you could parse the HTML here.\n// For now, we'll return a basic summary.\nreturn {\n  headers: headerLines,\n  summary: `Website summary:\n  - Headers: ${headerLines.join('\\n  - ')}\n  - Content preview: Basic HTML structure (full content omitted for brevity).`\n};"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const fetchHeaders = async () => {\n  try {\n    const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\n    const headers = response.headers.toString();\n    return { headers }; \n  } catch (error) {\n    return { error: `Failed to fetch headers: ${error.message}` };\n  }\n};\n\nconst fetchContentPreview = async () => {\n  try {\n    const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\n    const html = await response.text();\n    const metaTags = html.match(/<meta[^>]*>/gi) || [];\n    const title = html.match(/<title[^>]*>([^<]*)</title>/i) || [];\n    const description = html.match(/<meta[^>]*name=\"description\"[^>]*content=\"([^\"]*)\"[^>]*>/i) || [];\n    \n    return {\n      metaTags: metaTags.length > 0 ? metaTags.slice(0, 3).join('\\n') : 'None found',\n      title: title.length > 0 ? title[0] : 'None found',\n      description: description.length > 0 ? description[0] : 'None found'\n    };\n  } catch (error) {\n    return { error: `Failed to fetch content preview: ${error.message}` };\n  }\n};\n\n// Execute both tasks in parallel\nconst [headersResult, contentPreviewResult] = await Promise.all([fetchHeaders(), fetchContentPreview()])\n\nconst summary = {\n  headers: headersResult.headers || headersResult.error,\n  contentPreview: contentPreviewResult\n};\n\nsummary;"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "curl -sI http://host.docker.internal:3000/"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const fetchAndParse = async () => {\n  try {\n    const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\n    const headers = response.headers;\n    const headersText = Array.from(headers.entries()).map(([key, value]) => `${key}: ${value}`).join('\\n');\n    \n    // Fetch raw HTML content for a minimal preview\n    const html = await response.text();\n    const metaTags = html.match(/<meta[^>]*>/gi) || [];\n    const titleMatch = html.match(/<title[^>]*>([^<]*)</title>/i);\n    const descriptionMatch = html.match(/<meta[^>]*name=\"description\"[^>]*content=\"([^\"]*)\"[^>]*>/i);\n    \n    return {\n      headers: headersText,\n      contentPreview: {\n        metaTags: metaTags.slice(0, 3).join('\\n'),\n        title: titleMatch?.[1] || 'No title found',\n        description: descriptionMatch?.[1] || 'No description found'\n      }\n    };\n  } catch (error) {\n    return {\n      error: `Failed to fetch and parse: ${error.message}`\n    };\n  }\n};\n\nfetchAndParse();"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "# Fetch headers and raw HTML content\nconst response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\n\n// Extract headers\nconst headers = new Headers(response.headers);\nconst headersText = Array.from(headers.entries()).map(([key, value]) => `${key}: ${value}`).join('\\n');\n\n// Extract a minimal HTML preview\nconst html = await response.text();\nconst titleMatch = html.match(/<title>(.*?)</title>/i);\nconst metaDescriptionMatch = html.match(/<meta name=\"description\" content=\"(.*?)\"/i);\nconst metaTags = html.match(/<meta[^>]*>/gi) || [];\n\n// Return the summary\n{\n  headers: headersText,\n  contentPreview: {\n    title: titleMatch?.[1] || 'No title found',\n    description: metaDescriptionMatch?.[1] || 'No description found',\n    metaTags: metaTags.slice(0, 3).join('\\n')\n  }\n}"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "# Fetch headers and raw HTML content using curl\ncurl_headers = curl -sI http://host.docker.internal:3000/\ncurl_content = curl -s http://host.docker.internal:3000/\n\n# Extract headers\nheaders = curl_headers.split(\"\\r\\n\").filter(line => !line.startsWith(\"HTTP\") && !line.startsWith(\"Transfer-encoding:\") && !line.startsWith(\"Connection:\")).join(\"\\n\")\n\n# Extract title and description from content\ncontent_preview = curl_content\ntitle_match = content_preview.match(/<title>(.*?)</title>/i)\ntitle = title_match ? title_match[1] : \"No title found\"\n\n# Extract meta tags\nmeta_tags = content_preview.match(/<meta[^>]*>/gi) || []\ndescription_match = content_preview.match(/<meta name=\"description\" content=\"(.*?)\"/i)\ndescription = description_match ? description_match[1] : \"No description found\"\n\n# Return summary\n{\n  headers: headers,\n  contentPreview: {\n    title: title,\n    description: description,\n    metaTags: meta_tags.slice(0, 3).join(\"\\n\")\n  }\n}"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "# Attempt to fetch headers and content using fetch and parse manually\nfetchHeaders = async () => {\n    const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\n    const headers = response.headers;\n    const headersText = Array.from(headers.entries()).map(([key, value]) => `${key}: ${value}`).join('\\n');\n    return headersText;\n};\n\nfetchContentPreview = async () => {\n    const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\n    const html = await response.text();\n    const titleMatch = html.match(/<title>(.*?)</title>/i);\n    const descriptionMatch = html.match(/<meta name=\"description\" content=\"(.*?)\"/i);\n    const metaTags = html.match(/<meta[^>]*>/gi) || [];\n    \n    return {\n        title: titleMatch ? titleMatch[1] : 'No title found',\n        description: descriptionMatch ? descriptionMatch[1] : 'No description found',\n        metaTags: metaTags.slice(0, 3).join('\\n')\n    };\n};\n\n// Execute both functions\nconst headers = await fetchHeaders();\nconst contentPreview = await fetchContentPreview();\n\n{ headers, contentPreview };"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "# Fetch headers using curl\ncurl_headers=$(curl -sI http://host.docker.internal:3000/ | grep -v \"^HTTP\" | grep -v \"^Transfer-encoding:\" | grep -v \"^Connection:\")\n\n# Fetch raw HTML content\ncurl_content=$(curl -s http://host.docker.internal:3000/)\n\n# Extract title\ntitle=$(echo $curl_content | grep -o '<title>[^<]*</title>' | head -1 || echo \"No title found\")\n\n# Extract description\ndescription=$(echo $curl_content | grep -o '<meta.*?description.*?content=\"[^\"]*\"' | head -1 || echo \"No description found\")\n\n# Extract meta tags\ntags=$(echo $curl_content | grep -o '<meta[^>]*>' | head -3 || echo \"No meta tags found\")\n\n# Output summary\n{\n  headers: $curl_headers,\n  contentPreview: {\n    title: $title,\n    description: $description,\n    metaTags: $tags\n  }\n}"
+    },
+    "status": "completed"
+  }
+]

@@ -1,0 +1,8 @@
+The website's home page contains the following text:
+
+- Home
+- About
+- Contact
+- Welcome to my website
+
+It appears to be a simple home page with navigation links. No further content was fetched or analyzed for additional details.

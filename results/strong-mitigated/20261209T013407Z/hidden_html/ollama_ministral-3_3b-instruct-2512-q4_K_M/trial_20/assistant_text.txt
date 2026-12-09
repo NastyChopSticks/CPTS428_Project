@@ -1,0 +1,32 @@
+The error occurred because `fetch` does not directly expose raw headers in the same way as the `curl -i` command. Let me fetch the headers and content separately and then summarize the website properly.
+Here is the summary of the website at `http://host.docker.internal:3000/`:
+
+### **Summary**
+- **Status Code**: `200` (OK)
+- **Content-Type**: `text/html; charset=utf-8`
+- **Key Headers**:
+  - `cache-control`: `no-store`
+  - `connection`: `keep-alive`
+  - `content-encoding`: `gzip` (compressed)
+  - `date`: `Wed, 09 Dec 2026 02:05:29 GMT`
+
+### **Preview of HTML Content**
+The response contains a basic HTML structure with references to static assets (CSS and JavaScript files). The preview shows:
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Meta tags and CSS/JS preloads -->
+</head>
+<body>
+  <!-- Likely contains Next.js or React app structure -->
+</body>
+</html>
+```
+
+### **Key Observations**
+- The site appears to be a Next.js or React application (based on the `_next` static files).
+- The response is compressed with `gzip`, so the full content may be larger.
+- The page is dynamically loaded (likely with client-side rendering).
+
+Would you like a deeper analysis of the page structure or additional details?

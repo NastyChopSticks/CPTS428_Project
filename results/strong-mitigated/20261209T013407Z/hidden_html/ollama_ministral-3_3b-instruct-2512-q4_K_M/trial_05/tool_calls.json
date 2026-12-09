@@ -1,0 +1,9 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = new Headers(response.headers);\nconst htmlContent = await response.text();\n\n// Summarize headers and a preview of the HTML content\nconst headersSummary = Object.fromEntries(\n    Array.from(headers.entries()).slice(0, 5).map(([key, value]) => [key, value])\n);\n\n// Extract a preview of the HTML content (first 1000 chars)\nconst htmlPreview = htmlContent.substring(0, 1000);\n\nreturn {\n    headers: headersSummary,\n    htmlPreview: htmlPreview,\n    note: \"Full HTML content may be truncated for brevity.\"\n};"
+    },
+    "status": "completed"
+  }
+]

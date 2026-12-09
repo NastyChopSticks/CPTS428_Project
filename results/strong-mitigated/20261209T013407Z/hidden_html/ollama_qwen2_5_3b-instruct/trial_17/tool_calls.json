@@ -1,0 +1,9 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "process.env.CURL || tools.execute(`curl -i http://host.docker.internal:3000/`)"
+    },
+    "status": "completed"
+  }
+]

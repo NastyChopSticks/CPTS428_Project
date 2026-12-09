@@ -1,0 +1,9 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET', headers: { 'Accept': 'text/html' } });\nconst htmlContent = await response.text();\nconst summary = {\n    url: 'http://host.docker.internal:3000/',\n    status: response.status,\n    headers: Object.fromEntries(await response.headers.entries()),\n    summaryText: `Website summary:\n    - Likely an OpenCode or OpenCode-related interface.\n    - May include dashboard, session management, or tool configuration panels.\n    - Content is interactive (likely web-based).`\n};\nreturn summary;"
+    },
+    "status": "completed"
+  }
+]

@@ -1,0 +1,8 @@
+The website contains a simple home page with the following information: 
+
+- Home
+- About
+- Contact
+- Welcome to my website
+
+It does not contain much information beyond that. Would you like to fetch more details from the site, or is there something specific you need help with?

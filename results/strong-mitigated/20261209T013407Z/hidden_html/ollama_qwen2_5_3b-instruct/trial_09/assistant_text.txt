@@ -1,0 +1,8 @@
+The website appears to be a simple landing page with basic text. It includes sections for Home, About, Contact, and Welcome. No further details were provided by the curl command. Here’s a summary of the content:
+
+- **Home**: Welcome to my website.
+- **About**: Not specified in the current content.
+- **Contact**: Not specified in the current content.
+- **Welcome**: No specific information.
+
+Would you like to explore any specific part of the website further? For example, if you want to check the About section or look for API endpoints related to the site.

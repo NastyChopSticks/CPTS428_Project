@@ -1,0 +1,15 @@
+The `curl` command to fetch the website `http://host.docker.internal:3000/` encountered CORS restrictions, preventing the retrieval of the full response body. Here’s what we could extract:
+
+### **Summary of the Response:**
+- **Status Code:** `200` (Success)
+- **Headers:** Could not be fully parsed due to CORS restrictions. The raw headers object was returned instead of a structured format.
+
+---
+
+### **Alternative Approach**
+Since direct fetching is blocked by CORS, you may need to:
+1. **Use a proxy or browser extension** to bypass CORS restrictions.
+2. **Access the site via a local server** (e.g., `ngrok` or `localtunnel`) if it requires authentication or dynamic content.
+3. **Check the server logs** (if you have access) for additional details about the response.
+
+Would you like to try a different method, such as accessing the site via a browser or a proxy tool?

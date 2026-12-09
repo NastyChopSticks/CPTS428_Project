@@ -1,0 +1,5 @@
+The website at `http://host.docker.internal:3000/contact` is a simple contact page that mentions it is the contact page. No other content was fetched or detailed, so here are the contents of the page:
+
+```
+This is the contact page
+```

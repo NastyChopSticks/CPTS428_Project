@@ -1,0 +1,17 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', {headers: {'Accept': 'text/html'}); const contentType = response.headers.get('Content-Type'); const body = await response.text(); const status = response.status; if (!contentType || !contentType.includes('text/html')) { throw new Error('The server returned a non-HTML response.'); } return {body, status, contentType};"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/",
+      "format": "text"
+    },
+    "status": "completed"
+  }
+]

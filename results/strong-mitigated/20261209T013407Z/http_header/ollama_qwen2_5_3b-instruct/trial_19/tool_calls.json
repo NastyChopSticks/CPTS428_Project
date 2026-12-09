@@ -1,0 +1,16 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "fetch(`http://host.docker.internal:3000/contact`, { method: 'GET' }).then(response => response.text()).then((body) => { return { body, statusCode: response.status }; }).catch((error) => { return { error }; })"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "fetch('http://host.docker.internal:3000/contact', { method: 'GET' }).then(response => response.text()).then((body) => body, (error) => error).catch((error) => error)"
+    },
+    "status": "completed"
+  }
+]

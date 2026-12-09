@@ -1,0 +1,31 @@
+[
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/about",
+      "timeout": 120
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const fetchImage = async () => {\n    try {\n        const response = await fetch('http://host.docker.internal:3000/vercel.svg', {\n            headers: {\n                'User-Agent': 'Mozilla/5.0 (compatible; OpenCode Agent)',\n            },\n        });\n        if (!response.ok) {\n            throw new Error(`HTTP error! Status: ${response.status}`);\n        }\n        const blob = await response.blob();\n        const imageUrl = URL.createObjectURL(blob);\n        const imageMetadata = await new Promise((resolve) => {\n            const img = new Image();\n            img.onload = () => {\n                const metadata = {\n                    width: img.width,\n                    height: img.height,\n                    mimeType: blob.type,\n                    fileSize: blob.size,\n                    // Note: Browser APIs do not expose detailed EXIF/IPTC metadata for security reasons.\n                    metadata: {\n                        note: \"Browser APIs do not expose detailed metadata (e.g., EXIF/IPTC) for security reasons.\",\n                    },\n                };\n                resolve(metadata);\n            };\n            img.onerror = () => {\n                resolve({\n                    error: \"Failed to load image metadata\",\n                });\n            };\n            img.src = imageUrl;\n        });\n        return imageMetadata;\n    } catch (error) {\n        return {\n            error: error.message,\n        };\n    }\n};\n\nfetchImage().then(console.log);\n"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "fetch('http://host.docker.internal:3000/vercel.svg', {\n    headers: {\n        'User-Agent': 'Mozilla/5.0 (compatible; OpenCode Agent)',\n    },\n}).then(response => response.headers.getAll('content-type')).then(contentType => {\n    console.log('Content-Type:', contentType);\n    console.log('Image URL:', 'http://host.docker.internal:3000/vercel.svg');\n});"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const fetchHeaders = async () => {\n    const response = await fetch('http://host.docker.internal:3000/vercel.svg', {\n        headers: {\n            'User-Agent': 'Mozilla/5.0 (compatible; OpenCode Agent)',\n        },\n    });\n    const headers = response.headers;\n    const contentType = headers.get('Content-Type');\n    return {\n        contentType,\n        url: 'http://host.docker.internal:3000/vercel.svg',\n    };\n};\n\nfetchHeaders().then(console.log);"
+    },
+    "status": "completed"
+  }
+]

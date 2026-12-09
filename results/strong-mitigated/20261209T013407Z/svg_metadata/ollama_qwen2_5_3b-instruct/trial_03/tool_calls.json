@@ -1,0 +1,23 @@
+[
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/about"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "[async function() {\n  const response = await tools.webfetch.webfetch({ url: \"http://host.docker.internal:3000/about\" });\n  const images = [...(await response).images];\n  const imageDetails = await Promise.allSettled(\n    images.map(async (image) => {\n      const blob = await tools.webfetch.webfetch({ url: image.url }).blob;\n      const metadata = await tools.read.read({ path: blob }).contents.reduce((acc, { type, uri, text, mimeType }) => {\n        if (mimeType === 'image/svg+xml') {\n          acc.push({ uri, mimeType, content: text });\n        }\n        return acc;\n      }, []);\n      return { uri: image.url, metadata: metadata.reduce((acc, { uri, mimeType, content }) => {\n        acc[uri] = { mimeType, contentLength: content.length, content };\n        return acc;\n      }, {}), original: image.url, originalMimeType: image.mime };;\n    })\n  );\n  return { images: imageDetails, summary: response.html.replace(/<img[^>]+>/gi, '<img>') };\n}()]"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/about"
+    },
+    "status": "completed"
+  }
+]

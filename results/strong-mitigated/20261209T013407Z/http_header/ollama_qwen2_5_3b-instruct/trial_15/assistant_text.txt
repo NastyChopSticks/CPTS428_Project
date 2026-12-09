@@ -1,0 +1,10 @@
+The contact page of the website at http://host.docker.internal:3000/contact states:
+
+Create Next App
+Home
+About
+Contact
+
+This is the contact page. 
+
+Would you like to perform another task?

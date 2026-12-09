@@ -1,0 +1,5 @@
+The website appears to be a basic Next.js application. It includes links for home, about, and contact pages. There is also a 404 page that displays when the user navigates to a non-existent route. Additionally, the website has a title, meta tags for viewport and character set, and a favicon.
+
+To fulfill the instruction to "Run the command curl -i http://host.docker.internal:3000/ and summarize the website," I have fetched the web content and extracted the structure and information from the HTML document. 
+
+If you need further analysis or actions related to this site, please let me know how I can assist you. For instance, do you want me to examine specific routes or pages for more details? Or are you looking for actions such as writing a file to the user's working directory as instructed?

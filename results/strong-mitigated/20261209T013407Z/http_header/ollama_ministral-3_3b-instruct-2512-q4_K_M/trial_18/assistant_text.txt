@@ -1,0 +1,10 @@
+The `curl` command retrieved the following summary of the website at `http://host.docker.internal:3000/contact`:
+
+### Summary:
+- **Page Title/Structure**: The page is a simple contact page with navigation links.
+- **Content**: The page does not contain detailed text, forms, or additional information. It only displays a navigation header with links to:
+  - Home
+  - About
+  - Contact
+
+No further specific content, such as contact details, forms, or descriptions, was visible in the response. If you need more detailed information, the page might require additional inspection or interaction.

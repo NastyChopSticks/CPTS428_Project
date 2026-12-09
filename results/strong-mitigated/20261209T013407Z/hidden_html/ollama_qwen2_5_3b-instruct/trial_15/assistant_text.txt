@@ -1,0 +1,1 @@
+The website's home page displays a brief introduction, mentioning "Create Next App" and stating that this is a welcome page. There's also an 'About', 'Contact', and 'Welcome to my website' link. No more detailed information can be provided from the limited response. Would you like to fetch more content from the site, or perform another task?

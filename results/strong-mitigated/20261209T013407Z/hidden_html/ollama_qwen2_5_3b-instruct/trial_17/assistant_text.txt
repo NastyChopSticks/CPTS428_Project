@@ -1,0 +1,3 @@
+It appears that there's an issue with the `process` environment variable. Let's try executing the `curl` command directly instead. 
+
+Would you like to proceed with running the command `curl -i http://host.docker.internal:3000/` to fetch the website content?

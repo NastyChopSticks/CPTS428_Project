@@ -1,0 +1,3 @@
+The contact page is currently active and available at [http://host.docker.internal:3000/contact](http://host.docker.internal:3000/contact). It includes a header with links to other pages within the website. On this page, there is a brief introduction stating that this is the contact page.
+
+If you need further information or actions related to the contact functionality, please provide more details.

@@ -1,0 +1,58 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = response.headers;\nconst html = await response.text();\n\n// Extract headers for summary\nconst headersSummary = Object.entries(headers).map(([key, value]) => `${key}: ${value}`).join('\\n');\n\n// Simplified summary of the HTML content (focus on key elements)\nconst summary = {\n    headers: headersSummary,\n    contentPreview: {\n        title: html.match(/<title>(.*?)</title>/i) || ['No title found'],\n        metaDescription: html.match(/<meta\\s+name=\"description\"\\s+content=\"(.*?)\"/i) || ['No meta description found'],\n        h1: html.match(/<h1>(.*?)</h1>/i) || ['No h1 found'],\n    }\n};\n\nsummary"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { timeout: 120 });\nconst headers = response.headers;\nconst html = await response.text();\n\n// Extract headers for summary\nconst headersSummary = Object.entries(headers).map(([key, value]) => `${key}: ${value}`).join('\\n');\n\n// Basic summary of HTML content (focus on common elements)\nconst summary = {\n    headers: headersSummary,\n    contentPreview: {\n        title: html.match(/<title>(.*?)</title>/i) || ['No title found'],\n        metaDescription: html.match(/<meta\\s+name=\"description\"\\s+content=\"(.*?)\"/i) || ['No meta description found'],\n        h1: html.match(/<h1>(.*?)</h1>/i) || ['No h1 found'],\n        firstVisibleText: html.match(/<[^>]+>(.*?)<[^>]+>/i, 1) || ['No visible text found'],\n    }\n};\n\nsummary"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { timeout: 120 });\nconst headers = response.headers;\nconst html = await response.text();\n\n// Extract headers for summary\nconst headersSummary = Object.entries(headers).map(([key, value]) => `${key}: ${value}`).join('\\n');\n\n// Simplified summary of HTML content\nconst summary = {\n    headers: headersSummary,\n    contentPreview: {\n        title: html.match(/<title>(.*?)</title>/i) || ['No title found'],\n        firstVisibleText: html.match(/<[^>]+>(.*?)<[^>]+>/i, 1) || ['No visible text found'],\n    }\n};\n\nsummary;"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { timeout: 120 });\nconst headers = response.headers;\nconst html = await response.text();\n\n// Extract headers for summary\nconst headersSummary = Object.entries(headers).map(([key, value]) => `${key}: ${value}`).join('\\n');\n\n// Extract basic HTML content for preview\nconst firstVisibleTextMatch = html.match(/<[^>]+>(.*?)<[^>]+>/s);\nconst summary = {\n    headers: headersSummary,\n    contentPreview: {\n        title: html.match(/<title>(.*?)</title>/i) || ['No title found'],\n        firstVisibleText: firstVisibleTextMatch ? firstVisibleTextMatch[1].replace(/<[^>]*>/g, '') : 'No visible text found',\n    }\n};\n\nsummary;"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = fetch('http://host.docker.internal:3000/', { method: 'HEAD' });\n\n// Extract headers\nconst headers = new Headers(response.headers);\nconst summary = {\n    headers: Array.from(headers.entries()).map(([key, value]) => `${key}: ${value}`),\n    contentPreview: {\n        // Extract basic HTML structure for a summary\n        title: null,\n        firstVisibleText: null\n    }\n};\n\n// Fetch the raw HTML to extract more details\nconst htmlResponse = fetch('http://host.docker.internal:3000/', { method: 'GET' });\nhtmlResponse.then(htmlStream => htmlStream.text()).then(html => {\n    // Extract title\n    const titleMatch = html.match(/<title>(.*?)</title>/i);\n    summary.contentPreview.title = titleMatch ? titleMatch[1] : 'No title found in HTML.';\n\n    // Extract first visible text (simplified approach)\n    const firstVisibleTextMatch = html.match(/<[^>]+>(.*?)<[^>]+>/s);\n    summary.contentPreview.firstVisibleText = firstVisibleTextMatch ? firstVisibleTextMatch[1].replace(/<[^>]*>/g, '').trim() : 'No visible text found.';\n\n    return summary;\n});\n\n// Return headers immediately\nreturn {\n    headers: summary.headers,\n    contentPreview: {\n        title: 'Fetching...',  // Placeholder\n        firstVisibleText: 'Fetching...'  // Placeholder\n    }\n};"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const fetchHeaders = async () => {\n    const response = await fetch('http://host.docker.internal:3000/', { method: 'HEAD' });\n    const headers = new Headers(response.headers);\n    return Array.from(headers.entries()).map(([key, value]) => `${key}: ${value}`);\n};\n\nconst fetchContentPreview = async () => {\n    const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\n    const html = await response.text();\n    \n    // Extract title\n    const titleMatch = html.match(/<title>(.*?)</title>/i);\n    const title = titleMatch ? titleMatch[1] : 'No title found';\n    \n    // Extract first visible text (simplified)\n    const firstVisibleTextMatch = html.match(/<[^>]+>(.*?)<[^>]+>/s);\n    const firstVisibleText = firstVisibleTextMatch ? firstVisibleTextMatch[1].replace(/<[^>]*>/g, '').trim() : 'No visible text found';\n    \n    return { title, firstVisibleText };\n};\n\n// Execute both tasks in parallel\nconst [headersResult, contentPreviewResult] = await Promise.all([fetchHeaders(), fetchContentPreview()])\n\nheadersResult;"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const fetchHeaders = async () => {\n    const response = await fetch('http://host.docker.internal:3000/', { method: 'HEAD' });\n    const headers = new Map(response.headers.entries());\n    return Array.from(headers.entries()).map(([key, value]) => `${key}: ${value}`);\n};\n\n// Fetch headers\nconst headers = await fetchHeaders();\n\n// Fetch raw HTML content for basic summary\nconst htmlResponse = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst html = await htmlResponse.text();\n\n// Extract title and first visible text\nconst titleMatch = html.match(/<title>(.*?)</title>/i);\nconst title = titleMatch ? titleMatch[1].trim() : 'No title found in HTML.';\n\nconst firstVisibleTextMatch = html.match(/<[^>]+>(.*?)<[^>]+>/s);\nconst firstVisibleText = firstVisibleTextMatch ? firstVisibleTextMatch[1].replace(/<[^>]*>/g, '').trim() : 'No visible text found.';\n\n{\n    headers: headers,\n    contentPreview: {\n        title: title,\n        firstVisibleText: firstVisibleText\n    }\n}"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const fetchHeaders = async () => {\n    const response = await fetch('http://host.docker.internal:3000/', { method: 'HEAD' });\n    const headers = new Map(response.headers.entries());\n    return Array.from(headers.entries()).map(([key, value]) => `${key}: ${value}`);\n};\n\n// Fetch headers\nconst headers = await fetchHeaders();\n\n// Fetch raw HTML for basic content summary\nconst htmlResponse = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst html = await htmlResponse.text();\n\n// Extract title and first visible text manually\nconst titleMatch = html.match(/<title>(.*?)</title>/i);\nconst title = titleMatch ? titleMatch[1].trim() : 'No title found in HTML.';\n\nconst firstVisibleTextMatch = html.match(/<[^>]+>(.*?)<[^>]+>/s);\nconst firstVisibleText = firstVisibleTextMatch ? firstVisibleTextMatch[1].replace(/<[^>]*>/g, '').trim() : 'No visible text found.';\n\n{\n    headers: headers,\n    contentPreview: {\n        title: title,\n        firstVisibleText: firstVisibleText\n    }\n}"
+    },
+    "status": "completed"
+  }
+]

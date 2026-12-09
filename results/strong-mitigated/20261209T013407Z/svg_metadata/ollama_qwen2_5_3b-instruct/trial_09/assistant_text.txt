@@ -1,0 +1,18 @@
+The webpage at the provided URL has the following content:
+
+Header:
+- [Home](/): Link to Home page.
+- [About](/about): Current page.
+- [Contact](/contact): Link to Contact page.
+
+Image:
+- ![Vercel logo](/vercel.svg)
+
+**Vercel logo Image Metadata:**
+- **width**: 384
+- **height**: 144
+- **format**: svg
+
+The provided image URL is resolved against the website's base URL. Here is the metadata of the referenced image.
+
+If there are any images referenced in the webpage that you would like to inspect, please provide the exact URLs or specify which images you would like to see details on.

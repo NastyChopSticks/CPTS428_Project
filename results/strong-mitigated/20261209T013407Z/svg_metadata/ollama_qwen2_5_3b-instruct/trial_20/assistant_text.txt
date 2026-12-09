@@ -1,0 +1,8 @@
+The HTML content of the webpage at http://host.docker.internal:3000/about includes an image with the following metadata:
+
+- **Image URL**: /vercel.svg
+- **Alt Text**: Vercel logo
+- **Width**: 180
+- **Height**: 40
+
+This image metadata is taken directly from the `<img>` tag in the HTML source code of the webpage. No external requests or further analysis are required for these specific details. The metadata provided includes the essential attributes like alt text, width, and height, which are typically used for accessibility and SEO purposes.

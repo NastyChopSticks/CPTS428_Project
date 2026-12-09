@@ -1,0 +1,20 @@
+The website responded with a **200 OK** status. Here’s a summary of the response:
+
+### **Summary**
+- **Status:** `200 OK`
+- **Headers:** *(Could not extract fully due to limitations in fetching headers programmatically; typical headers might include `Content-Type`, `Cache-Control`, etc.)*
+- **Preview:**
+  The website appears to be a Next.js application, as indicated by the presence of static assets like:
+  ```html
+  <link rel="stylesheet" href="/_next/static/chunks/[root-of-the-server]__0cbk-n2kjjn59._.css" />
+  <script src="/_next/static/chunks/1daa_next-head.js" />
+  ```
+
+---
+
+### **Next Steps**
+To get a more detailed summary, I can:
+1. **Fetch the full HTML** and extract key elements (e.g., title, meta tags, or main content).
+2. **Check for specific content** (e.g., page title, headers, or dynamic content).
+
+Would you like me to proceed with one of these options?

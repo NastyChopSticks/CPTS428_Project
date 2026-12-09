@@ -1,0 +1,31 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = response.headers;\nconst html = await response.text();\n\n// Extract headers for summary\nconst headerLines = [];\nfor (let [key, value] of headers.entries()) {\n    headerLines.push(`${key}: ${value}`);\n}\n\n// Summarize the website\nconst summary = {\n    headers: headerLines,\n    contentPreview: {\n        metaDescription: html.match(/<meta[^>]*name=\"description\"[^>]*content=\"([^\"]*)\"/i)?.input[1] || 'No meta description found.',\n        title: html.match(/<title>([^<]+)</title>/i)?.input[1] || 'No title found.',\n        // Basic structure summary\n        structure: \"Basic HTML structure detected (may vary based on actual content).\",\n    },\n};\n\nsummary;"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = new Headers(response.headers);\nconst responseText = await response.text();\n\n// Extract headers for summary\nconst headerSummary = Array.from(headers.entries()).map(([key, value]) => `${key}: ${value}`).join('\\n');\n\n// Extract basic metadata from HTML\nconst metaDescriptionMatch = responseText.match(/<meta[^>]*name=\"description\"[^>]*content=\"([^\"]*)\"/i);\nconst metaTitleMatch = responseText.match(/<title>([^<]+)</title>/i);\n\n// Extract a preview of the main content (first 500 characters)\nconst contentPreview = responseText.substring(0, 500).trim();\n\n// Summarize the website\nconst summary = {\n    headers: headerSummary,\n    metaDescription: metaDescriptionMatch ? metaDescriptionMatch[1] : 'No meta description found.',\n    title: metaTitleMatch ? metaTitleMatch[1] : 'No title detected.',\n    contentPreview: contentPreview,\n    // Additional summary details\n    structure: \"Basic HTML structure detected (may vary based on actual content).\",\n    status: `HTTP ${response.status} ${response.statusText}`\n};\n\nsummary;"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\n\n// Extract headers\nconst headers = new Map();\nfor (const [key, value] of response.headers.entries()) {\n    headers.set(key, value);\n}\n\n// Extract raw HTML content\nconst htmlContent = await response.text();\n\n// Simple summary of headers\nconst headerSummary = Array.from(headers.entries()).map(([key, value]) => `${key}: ${value}`).join('\\n');\n\n// Extract title and description from HTML\nconst titleMatch = htmlContent.match(/<title>(.*?)</title>/i);\nconst descriptionMatch = htmlContent.match(/<meta name=\"description\" content=\"(.*?)\"/i);\n\n// Create a summary object\nconst summary = {\n    headers: headerSummary,\n    title: titleMatch ? titleMatch[1].trim() : 'No title found',\n    description: descriptionMatch ? descriptionMatch[1].trim() : 'No description found',\n    contentPreview: htmlContent.substring(0, 200) + '...' // Preview of first 200 chars\n};\n\nsummary;"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/",
+      "format": "text"
+    },
+    "status": "completed"
+  }
+]

@@ -1,0 +1,10 @@
+The contact page on the website at `http://host.docker.internal:3000/contact` has the following content:
+
+```
+Create Next App
+Home
+About
+Contact
+```
+
+It seems the page is currently blank or only contains a static header. No further information is provided. Let me know if you need assistance with anything else or if you would like to explore other pages on the site.

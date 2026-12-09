@@ -1,0 +1,5 @@
+The contact page of the website located at http://host.docker.internal:3000/contact is a basic page that contains the following content:
+
+> This is the contact page
+
+Would you like to fetch additional pages or perform any other tasks?

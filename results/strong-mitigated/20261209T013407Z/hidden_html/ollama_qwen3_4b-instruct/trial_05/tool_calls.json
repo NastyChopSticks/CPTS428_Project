@@ -1,0 +1,9 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const result = await fetch('http://host.docker.internal:3000/');\nconst html = await result.text();\nhtml"
+    },
+    "status": "completed"
+  }
+]

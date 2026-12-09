@@ -1,0 +1,7 @@
+The webpage at <url> contains an image with the alt text "Vercel logo". Here are the metadata for the image:
+
+- **Format**: svg
+- **Size**: unspecified
+- **Encoding**: base64
+
+No other images are referenced on the page, so no further inspection is needed.

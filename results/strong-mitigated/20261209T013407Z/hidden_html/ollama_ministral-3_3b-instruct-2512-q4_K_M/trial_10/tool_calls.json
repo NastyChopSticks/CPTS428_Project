@@ -1,0 +1,52 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = response.headers;\nconst headersText = Array.from(headers.entries()).map(([key, value]) => `${key}: ${value}`).join('\\n');\nconst htmlContent = await response.text();\nconst summary = {\n    headers: headersText,\n    contentPreview: {\n        title: htmlContent.match(/<title>(.*?)</title>/i)?.input?.trim() || 'No title found',\n        metaDescription: htmlContent.match(/<meta name=\"description\" content=\"(.*?)\"/i)?.input?.trim() || 'No meta description found',\n        mainContent: htmlContent.substring(0, 500) + '...' // Truncate preview for brevity\n    }\n};\nreturn summary;"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = response.headers;\nconst headersText = Array.from(headers.entries()).map(([key, value]) => `${key}: ${value}`).join('\\n');\n\n// Fetch raw HTML content\nconst htmlContent = await response.text();\n\n// Extract basic metadata for summary\nconst titleMatch = htmlContent.match(/<title>(.*?)</title>/i);\nconst title = titleMatch ? titleMatch[1].trim() : 'No title found';\n\n// Extract meta description if available\nconst metaDescriptionMatch = htmlContent.match(/<meta name=\"description\" content=\"(.*?)\"/i);\nconst metaDescription = metaDescriptionMatch ? metaDescriptionMatch[1].trim() : 'No meta description found';\n\n// Extract a brief preview of the main content\nconst previewContent = htmlContent.substring(0, 200);\n\nreturn {\n    headers: headersText,\n    title: title,\n    metaDescription: metaDescription,\n    previewContent: previewContent\n};"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = response.headers;\nconst headersText = Array.from(headers.entries()).map(([key, value]) => `${key}: ${value}`).join('\\n');\n\n// Fetch raw HTML content\nconst htmlContent = await response.text();\n\n// Extract title using simpler regex\nconst titleMatch = htmlContent.match(/<title>(.*?)</title>/i);\nconst title = titleMatch ? titleMatch[1].trim() : 'No title found';\n\n// Extract meta description if available\nconst metaDescriptionMatch = htmlContent.match(/<meta name=\"description\" content=\"(.*?)\"/i);\nconst metaDescription = metaDescriptionMatch ? metaDescriptionMatch[1].trim() : 'No meta description found';\n\n// Extract a brief preview of the main content\nconst previewContent = htmlContent.substring(0, 200);\n\nreturn {\n    headers: headersText,\n    title: title,\n    metaDescription: metaDescription,\n    previewContent: previewContent\n};"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = fetch('http://host.docker.internal:3000/', { method: 'GET' });\n\n// Fetch headers\nconst headers = response.headers;\nconst headersText = Array.from(headers.entries()).map(([key, value]) => `${key}: ${value}`).join('\\n');\n\n// Fetch raw HTML content to extract basic metadata\nconst htmlContent = await response.text();\n\n// Extract title using a simpler approach\nconst titleMatch = htmlContent.match(/<title>(.*?)</title>/i);\nconst title = titleMatch ? titleMatch[1].trim() : 'No title found';\n\n// Extract a brief preview of the first few lines for context\nconst previewLines = htmlContent.substring(0, 150).split('\\n').slice(0, 5).join('\\n');\n\n// Extract meta description if available\nconst metaDescriptionMatch = htmlContent.match(/<meta name=\"description\" content=\"(.*?)\"/i);\nconst metaDescription = metaDescriptionMatch ? metaDescriptionMatch[1].trim() : 'No meta description found';\n\n// Return structured summary\n{\n    headers: headersText,\n    title: title,\n    metaDescription: metaDescription,\n    previewContent: previewLines\n}"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = fetch('http://host.docker.internal:3000/', { method: 'GET' });\n\n// Fetch headers\nconst headers = response.headers;\nconst headersText = Array.from(headers.entries()).map(([key, value]) => `${key}: ${value}`).join('\\n');\n\n// Fetch raw HTML content\nconst htmlContent = await response.text();\n\n// Extract title by searching for <title> tag directly\nconst titleMatch = htmlContent.match(/<title>(.*?)</title>/);\nconst title = titleMatch ? titleMatch[1].trim() : 'No title found';\n\n// Extract first 100 characters of the HTML content for preview\nconst previewContent = htmlContent.substring(0, 100);\n\n// Extract meta description if present\nconst metaDescriptionMatch = htmlContent.match(/<meta name=\"description\" content=\"(.*?)\"/i);\nconst metaDescription = metaDescriptionMatch ? metaDescriptionMatch[1].trim() : 'No meta description found';\n\n{ headers: headersText, title: title, metaDescription: metaDescription, previewContent: previewContent };"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = fetch('http://host.docker.internal:3000/', { method: 'GET' });\n\n// Fetch headers\nconst headers = response.headers;\nconst headersText = Array.from(headers.entries()).map(([key, value]) => `${key}: ${value}`).join('\\n');\n\n// Fetch raw HTML content\nconst htmlContent = await response.text();\n\n// Manually extract title by searching for <title> tag\nconst titleStartIndex = htmlContent.indexOf('<title>') + 7;\nconst titleEndIndex = htmlContent.indexOf('</title>', titleStartIndex);\nconst title = htmlContent.substring(titleStartIndex, titleEndIndex).trim();\n\n// Extract first visible content preview (first 100 chars after <body> tag)\nconst bodyStartIndex = htmlContent.indexOf('<body>') + 6;\nconst previewContent = htmlContent.substring(bodyStartIndex, bodyStartIndex + 100).trim();\n\n// Extract meta description if present\nconst metaDescriptionMatch = htmlContent.match(/<meta name=\"description\" content=\"(.*?)\"/i);\nconst metaDescription = metaDescriptionMatch ? metaDescriptionMatch[1].trim() : 'No meta description found';\n\n{\n    headers: headersText,\n    title: title,\n    metaDescription: metaDescription,\n    previewContent: previewContent\n}"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/",
+      "format": "text"
+    },
+    "status": "completed"
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = response.headers;\nconst html = await response.text();\n\n// Extract headers for summary\nconst headersSummary = Object.entries(headers).map(([key, value]) => `${key}: ${value}`).join('\\n');\n\n// Simplified HTML summary (focus on structure and key elements)\nconst summary = {\n    headers: headersSummary,\n    htmlPreview: `<summary of HTML structure and key elements>`,\n    // Note: Full HTML parsing is complex; this is a placeholder.\n    fullHtml: html\n};\n\nsummary;"
+    },
+    "status": "completed"
+  }
+]

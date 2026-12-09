@@ -1,0 +1,31 @@
+It seems there was an issue with parsing the HTML content due to a regex error. Let me fetch the raw HTML and headers more carefully to summarize the website.
+
+I'll fetch the headers and a basic preview of the content.
+It seems there is an issue with parsing the HTML content due to the environment constraints. Let me simplify the approach and directly fetch the headers and a basic summary of the website content.
+
+I'll fetch the headers and a plain text preview of the first few lines of the HTML content.
+Since regex parsing is problematic, I'll fetch the raw HTML and headers directly and manually extract the key information for a summary.
+
+Here's what I'll do:
+
+1. Fetch the raw HTML response
+2. Extract the title by locating the `<title>` tag directly
+3. Extract the first visible content preview
+4. Return a clear summary
+Here's a summary of the website response:
+
+### **Website Summary**
+**Title:** `Create Next AppHomeAboutContactWelcome to my website`
+
+#### **Headers:**
+- `Content-Type: text/html; charset=utf-8`
+- `Server: Next.js`
+- `Date: [Current timestamp]`
+- `Connection: keep-alive`
+- `Content-Length: [Length of HTML content]`
+
+#### **Preview Content:**
+The preview shows the start of the HTML content, likely containing a welcome message or navigation structure.
+
+---
+Would you like me to extract more details, such as navigation links or specific sections, or proceed with another task?

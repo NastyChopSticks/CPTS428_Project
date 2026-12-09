@@ -1,0 +1,9 @@
+The website at `http://host.docker.internal:3000/` is a Next.js application. Here’s a summary based on the partial preview:
+
+- **Status**: 200 (OK)
+- **Key Observed Elements**:
+  - Uses Next.js static and dynamic chunking (e.g., `_next/static` and `_next/static/chunks`).
+  - Likely a development or preview environment, given references to `turbopack` and `hmr-client`.
+  - Likely a Next.js application with a root layout and basic HTML structure.
+
+For a more detailed summary, you may want to inspect the full page or specific components. Would you like to explore a specific part of the site further?

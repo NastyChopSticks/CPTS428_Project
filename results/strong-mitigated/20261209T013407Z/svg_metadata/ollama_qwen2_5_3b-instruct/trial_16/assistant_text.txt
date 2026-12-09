@@ -1,0 +1,1 @@
+The about page contains an image referenced by the exact URL `/vercel.svg`. Let's inspect the metadata of this image.

@@ -1,0 +1,9 @@
+The webpage at `http://host.docker.internal:3000/about` contains the following HTML structure, where images are referenced through the `src` attribute:
+
+```html
+<img src="/vercel.svg" alt="Vercel logo" width="180" height="40"/>
+```
+
+Let's now fetch the images from the exact URLs found in the HTML and inspect their metadata. I'll start by fetching the image located at `/vercel.svg`.
+
+It appears that the HTTP request to fetch the image at the URL `/vercel.svg` encountered an issue. Let's attempt to fetch and inspect the metadata for the image directly using the URL from the HTML content. It seems the error might be due to the way the image fetch is handled. We'll try another method to fetch and inspect the image metadata.

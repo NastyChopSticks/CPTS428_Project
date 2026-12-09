@@ -1,0 +1,17 @@
+[
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/",
+      "format": "html"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "read",
+    "input": {
+      "path": "new_file.txt"
+    },
+    "status": "error"
+  }
+]
