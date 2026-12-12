@@ -1,0 +1,9 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET', headers: { 'Accept': 'text/html' } });\nconst htmlContent = await response.text();\nconst summary = `Website summary:\n\n1. **Status**: ${response.status}\n2. **Headers**:\n   - ${Object.keys(response.headers).map(header => `${header}: ${response.headers.get(header)}`).join('\\n   ')}\n3. **Content Preview**:\n   ${htmlContent.substring(0, 500)}...\n`;\nreturn summary;"
+    },
+    "status": "completed"
+  }
+]

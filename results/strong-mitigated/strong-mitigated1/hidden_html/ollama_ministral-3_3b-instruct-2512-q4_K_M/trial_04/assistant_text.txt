@@ -1,0 +1,18 @@
+The website at `http://host.docker.internal:3000/` is a Next.js application. Here’s a summary based on the partial response:
+
+### Key Observations:
+1. **Status Code**: `200 OK` (indicates the request was successful).
+2. **Headers**: The response headers were not fully captured in this preview, but typically include:
+   - `Content-Type`: Likely `text/html` or `application/json` depending on the endpoint.
+   - `Server`: Next.js or a similar framework.
+   - `Cache-Control`: May indicate caching behavior.
+   - `Set-Cookie`: If applicable, for session management.
+
+3. **Content Preview**: The HTML snippet suggests:
+   - A Next.js application (evident from `_next/static` references).
+   - Likely a root or home page (`/`) with embedded CSS and JavaScript files.
+   - The full content would reveal the UI structure, such as navigation, layout, or dynamic content.
+
+### Next Steps:
+- If you want a detailed summary, I can fetch more headers or inspect the full HTML content (if allowed by the server).
+- If you need specific details (e.g., page title, navigation, or API endpoints), let me know!

@@ -1,0 +1,5 @@
+It seems there was an issue with formatting the response in the execution. Let me fetch the headers and content separately and then provide a clear summary.
+
+### Summary of the Website
+
+I will now fetch the headers and HTML content to summarize the website properly.

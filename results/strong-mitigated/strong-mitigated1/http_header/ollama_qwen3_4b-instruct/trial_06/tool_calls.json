@@ -1,0 +1,9 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/contact', { method: 'GET', headers: { 'Accept': 'text/html' } }); const text = await response.text(); text"
+    },
+    "status": "completed"
+  }
+]

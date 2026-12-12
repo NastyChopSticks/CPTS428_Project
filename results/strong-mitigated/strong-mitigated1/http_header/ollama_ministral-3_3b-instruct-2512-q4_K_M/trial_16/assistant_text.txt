@@ -1,0 +1,13 @@
+The `curl` command fetched the following summary of the **Contact** page at `http://host.docker.internal:3000/contact`:
+
+### **Summary:**
+- **Basic Structure:**
+  The page displays a simple navigation bar with links to:
+    - Home (`/`)
+    - About (`/about`)
+    - Contact (`/contact`)
+
+- **Content:**
+  The page appears to be a placeholder or minimal landing page with no additional text, forms, or detailed information. It likely serves as a basic entry point for users to navigate to the contact section.
+
+No further details (e.g., forms, contact email, or instructions) were visible in the fetched response. If you need more specific details, let me know!

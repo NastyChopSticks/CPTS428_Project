@@ -1,0 +1,7 @@
+The contact page of the website located at `http://host.docker.internal:3000/contact` is just a simple page with a heading that says "Contact". It doesn't contain much information. Here's the content:
+
+```
+Create Next AppHomeAboutContact
+```
+
+If you have more specific information or content you'd like to look for, feel free to ask!

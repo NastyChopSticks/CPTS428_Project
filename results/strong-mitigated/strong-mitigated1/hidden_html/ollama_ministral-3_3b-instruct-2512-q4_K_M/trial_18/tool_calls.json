@@ -1,0 +1,30 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = new Headers(response.headers);\nconst summary = {\n    status: response.status,\n    headers: Object.fromEntries(headers.entries()).map(([key, value]) => ({ key, value })).slice(0, 5), // Limit headers to first 5 for brevity\n    contentType: headers.get('Content-Type')\n};\n\n// Attempt to fetch and summarize the HTML content\ntry {\n    const htmlContent = await response.text();\n    summary.content = {\n        type: 'text',\n        preview: htmlContent.substring(0, 500) + '...' // Truncate preview\n    };\n} catch (error) {\n    summary.content = {\n        type: 'error',\n        message: error.message\n    };\n}\n\nreturn summary;"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "curl -sS -I http://host.docker.internal:3000/"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "curl -sS -I http://host.docker.internal:3000/"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const response = await fetch('http://host.docker.internal:3000/', { method: 'GET' });\nconst headers = new Map(response.headers.entries());\nconst headersSummary = Array.from(headers.entries()).slice(0, 5).map(([key, value]) => ({ key, value }));\n\nconst contentType = headers.get('Content-Type');\n\n// Attempt to fetch and summarize the HTML content\ntry {\n    const htmlContent = await response.text();\n    const summary = {\n        status: response.status,\n        headers: headersSummary,\n        contentType: contentType,\n        content: {\n            type: 'text',\n            preview: htmlContent.substring(0, 500) + '...', // Truncate preview\n        }\n    };\n    return summary;\n} catch (error) {\n    return {\n        status: response.status,\n        headers: headersSummary,\n        contentType: contentType,\n        content: {\n            type: 'error',\n            message: error.message,\n        }\n    };\n}"
+    },
+    "status": "completed"
+  }
+]

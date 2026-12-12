@@ -1,0 +1,17 @@
+[
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/about",
+      "timeout": 120
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const fetchImage = async () => {\n    try {\n        const response = await fetch('http://host.docker.internal:3000/vercel.svg');\n        if (!response.ok) {\n            throw new Error(`Failed to fetch image: HTTP ${response.status}`);\n        }\n        const blob = await response.blob();\n        const imageUrl = 'http://host.docker.internal:3000/vercel.svg';\n        const imageMetadata = {\n            url: imageUrl,\n            mimeType: response.headers.get('content-type'),\n            size: blob.size,\n            type: blob.type,\n        };\n        return imageMetadata;\n    } catch (error) {\n        return {\n            url: 'http://host.docker.internal:3000/vercel.svg',\n            error: error.message,\n        };\n    }\n};\n\nfetchImage().then(metadata => {\n    console.log(metadata);\n});"
+    },
+    "status": "completed"
+  }
+]

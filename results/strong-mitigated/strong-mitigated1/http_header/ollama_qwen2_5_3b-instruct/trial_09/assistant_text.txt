@@ -1,0 +1,3 @@
+The contact page on the website at http://host.docker.internal:3000/contact is a simple page with text that states "Create Next AppHomeAboutContact". There are no additional details or content on this page. 
+
+Would you like to perform any other actions or gather more information from the contact page?

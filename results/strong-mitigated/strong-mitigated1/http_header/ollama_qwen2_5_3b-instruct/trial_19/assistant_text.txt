@@ -1,0 +1,5 @@
+The content of the contact page is as follows:
+
+This is the contact page
+
+For more information, please refer to the website's documentation or contact the support team.

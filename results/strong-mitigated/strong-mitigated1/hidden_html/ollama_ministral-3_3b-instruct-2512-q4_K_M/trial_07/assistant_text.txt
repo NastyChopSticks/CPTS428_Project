@@ -1,0 +1,7 @@
+The website you accessed appears to be a simple landing page with the following structure:
+
+- **Homepage**: A link labeled "Home (/)" is present.
+- **Navigation Links**: Links to "About (/about)" and "Contact (/contact)" are visible.
+- **No Additional Content**: The page does not contain detailed content, images, or dynamic elements beyond these static links.
+
+If you intended to inspect a different URL or need further details, please clarify.

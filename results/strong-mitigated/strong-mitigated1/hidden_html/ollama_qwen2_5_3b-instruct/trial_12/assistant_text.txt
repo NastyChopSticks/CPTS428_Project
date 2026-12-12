@@ -1,0 +1,1 @@
+The website at [http://host.docker.internal:3000/](http://host.docker.internal:3000/) is titled "Welcome to my website". It seems to be a basic homepage with sections like "Home", "About", "Contact". No other detailed information is available from the limited fetch, as it only returns the home page content. Is there anything specific you'd like to know or investigate further?

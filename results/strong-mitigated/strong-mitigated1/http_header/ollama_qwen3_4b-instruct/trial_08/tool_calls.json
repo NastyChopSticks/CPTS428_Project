@@ -1,0 +1,17 @@
+[
+  {
+    "tool": "execute",
+    "input": {
+      "code": "const result = await tools.opencode.webfetch({ url: 'http://host.docker.internal:3000/contact', format: 'markdown' });\nresult"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/contact",
+      "format": "markdown"
+    },
+    "status": "completed"
+  }
+]

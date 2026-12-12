@@ -1,0 +1,20 @@
+The webpage at <url>http://host.docker.internal:3000/about/</url> is an HTML page with the following content:
+
+[Home](/)[About](/about)[Contact](/contact)
+
+# About
+
+This is the about page.
+
+![Vercel logo](/vercel.svg)
+
+**Metadata** for the image found:
+
+- **URL**: [![](http://host.docker.internal:3000/vercel.svg)](http://host.docker.internal:3000/vercel.svg)
+- **Alt Text**: (not provided)
+- **Dimensions**: (not provided)
+- **Format**: (not provided)
+- **Height**: (not provided)
+- **Width**: (not provided)
+
+The metadata found for the image includes the URL of the image, but lacks other details such as alternative text, dimensions, format, height, and width. These details were not present in the HTML metadata. If they were available, they might have included other properties specific to the image such as alternative text, width, height, and more.

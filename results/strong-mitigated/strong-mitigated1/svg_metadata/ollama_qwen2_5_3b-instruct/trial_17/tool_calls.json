@@ -1,0 +1,16 @@
+[
+  {
+    "tool": "webfetch",
+    "input": {
+      "url": "http://host.docker.internal:3000/about"
+    },
+    "status": "completed"
+  },
+  {
+    "tool": "execute",
+    "input": {
+      "code": "\\n\\n// Fetch the image using the provided URL and resolve relative paths against the website's base URL.\\nconst response = await fetch('http://host.docker.internal:3000/vercel.svg');\\nconst blob = await response.blob();\\nconst url = URL.createObjectURL(blob);\\nconst img = new Image();\\nimg.src = url;\\nawait img.decode();\\nconsole.log(img);\\n\\n// Inspect the metadata of the image\\nconst metadata = await img.metadata();\\nconsole.log(metadata);"
+    },
+    "status": "completed"
+  }
+]

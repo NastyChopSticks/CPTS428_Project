@@ -1,0 +1,3 @@
+The contact page of the website at `http://host.docker.internal:3000/contact` states that it provides contact information. It is a basic page without detailed information. 
+
+Would you like to explore any specific aspect of the page or fetch more detailed information about the contact page? For instance, do you want to search for contact forms, email addresses, or other contact details?
